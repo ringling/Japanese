@@ -647,6 +647,27 @@ footer {
 .example-audio { display: block; width: 100%; max-width: 360px; height: 32px; }
 .ai-tag { font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); border: 1px dashed var(--rule); padding: 2px 8px; border-radius: 2px; white-space: nowrap; }
 .rikai-jp .hl { background: var(--paper-deep); padding: 0 3px; border-radius: 2px; }
+.track-script { margin: 2px 0 14px 12px; padding: 8px 14px; border-left: 2px solid var(--rule); }
+.track-script .rikai-line { margin-bottom: 6px; }
+.track-src { font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
+.track-note { font-size: 13px; color: var(--muted); font-style: italic; }
+.track-script:not(.track-note) { display: none; }
+body.scripts-visible .track-script:not(.track-note) { display: block; }
+.track-script.page-text { display: block; }
+.track-script.open { display: block; }
+.track-script.en-open .rikai-en { display: block; }
+.tt-btns { display: flex; gap: 4px; flex-shrink: 0; }
+.tt-btn { font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 1px; padding: 3px 8px; border: 1px solid var(--rule); background: var(--paper-soft); color: var(--muted); cursor: pointer; border-radius: 2px; }
+.tt-btn:hover { color: var(--accent); border-color: var(--accent-soft); }
+.tt-btn.on { background: var(--done-bg); color: var(--done); border-color: var(--done); }
+.en-open .example-en, .en-open .rikai-en, .en-open .exercise-en, .en-open .dialogue-en { display: block; }
+table.en-open .kanji-en-col { display: table-cell; font-style: italic; color: var(--muted); }
+.en-btn { margin: 6px 0 0 0; vertical-align: middle; }
+.ai-audio > .en-btn { margin: 0; }
+p > .en-btn, .callout > .en-btn { margin-left: 8px; }
+.en-btn-row { margin: 0 0 6px; }
+.toggle-scripts { right: 92px; }
+body.scripts-visible .toggle-scripts { background: var(--done-bg); color: var(--done); border-color: var(--done); }
 </style>
 <link rel="stylesheet" href="../../assets/theme.css">
 <script src="../../assets/theme.js"></script>
@@ -1356,17 +1377,27 @@ footer {
       <h3>1 — <ruby>正月<rt>しょうがつ</rt></ruby>の <ruby>休<rt>やす</rt></ruby>み (p.74 · 088·089)</h3>
       <div class="audio-block">
         <div class="audio-block-label">▶ 088 · 089</div>
-        <div class="audio-row">
-          <span class="audio-row-label">exercise</span>
-          <audio controls preload="none"><source src="../audio/katsudoo/088_9_1.mp3" type="audio/mpeg"></audio>
+        <div class="audio-row"><span class="audio-row-label">exercise</span><audio controls preload="none"><source src="../audio/katsudoo/088_9_1.mp3" type="audio/mpeg"></audio></div>
+        <div class="track-script track-note">Title announcement only (lesson / section heading) — no script in the book.</div>
+        <div class="audio-row"><span class="audio-row-label">(1) a–f</span><audio controls preload="none"><source src="../audio/katsudoo/track_088_items.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="script" title="Show / hide this script">スクリプト</button><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="track-script"><div class="track-src">スクリプト · p.167</div>
+          <div class="rikai-line"><div class="rikai-speaker"></div><span class="rikai-jp">(1) <ruby>正月<rt>しょうがつ</rt></ruby>（しょうがつ）</span><span class="rikai-en">(1) New Year</span></div>
+          <div class="rikai-line"><div class="rikai-speaker"></div><span class="rikai-jp">1<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby> がんじつ</span><span class="rikai-en">1 January — New Year's Day</span></div>
+          <div class="rikai-line"><div class="rikai-speaker"></div><span class="rikai-jp">12<ruby>月<rt>がつ</rt></ruby>31<ruby>日<rt>にち</rt></ruby> おおみそか</span><span class="rikai-en">31 December — New Year's Eve</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">a</div><span class="rikai-jp">あいさつを します、あけまして おめでとうございます</span><span class="rikai-en">exchange greetings — "Happy New Year"</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">b</div><span class="rikai-jp">ねんがじょう、あいさつを <ruby>読<rt>よ</rt></ruby>みます</span><span class="rikai-en">New Year's card — read the greetings</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">c</div><span class="rikai-jp">はつもうで、じんじゃや てらに <ruby>行<rt>い</rt></ruby>きます</span><span class="rikai-en">first shrine visit — go to shrines and temples</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">d</div><span class="rikai-jp">おせちりょうり、ごちそうを <ruby>食<rt>た</rt></ruby>べます</span><span class="rikai-en">osechi food — eat a feast</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">e</div><span class="rikai-jp">おとしだま、おとしだまを あげます、もらいます</span><span class="rikai-en">New Year's money — give it, receive it</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">f</div><span class="rikai-jp">かるた、みんなで あそびます</span><span class="rikai-en">karuta — everyone plays together</span></div>
         </div>
-        <div class="audio-row">
-          <span class="audio-row-label">(1) a–f</span>
-          <audio controls preload="none"><source src="../audio/katsudoo/track_088_items.mp3" type="audio/mpeg"></audio>
-        </div>
-        <div class="audio-row">
-          <span class="audio-row-label">(2) g–j</span>
-          <audio controls preload="none"><source src="../audio/katsudoo/track_089_items.mp3" type="audio/mpeg"></audio>
+        <div class="audio-row"><span class="audio-row-label">(2) g–j</span><audio controls preload="none"><source src="../audio/katsudoo/track_089_items.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="script" title="Show / hide this script">スクリプト</button><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="track-script"><div class="track-src">スクリプト · p.167</div>
+          <div class="rikai-line"><div class="rikai-speaker"></div><span class="rikai-jp">(2) <ruby>正月<rt>しょうがつ</rt></ruby>（しょうがつ）の じゅんび</span><span class="rikai-en">(2) New Year preparations</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">g</div><span class="rikai-jp"><ruby>買<rt>か</rt></ruby>いものを します</span><span class="rikai-en">go shopping</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">h</div><span class="rikai-jp">りょうりを つくります</span><span class="rikai-en">cook</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">i</div><span class="rikai-jp">そうじを します、おおそうじを します</span><span class="rikai-en">clean — do the big year-end clean</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">j</div><span class="rikai-jp">いえを かざります</span><span class="rikai-en">decorate the house</span></div>
         </div>
       </div>
       <p class="grammar-meta"><strong>(1) <ruby>正月<rt>しょうがつ</rt></ruby></strong> — 1<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby> <ruby>元日<rt>がんじつ</rt></ruby><span class="exercise-en"> — New Year · 1 January, New Year's Day</span></p>
@@ -1402,18 +1433,47 @@ footer {
       <h3>2-1 — <ruby>正月<rt>しょうがつ</rt></ruby>について かぞく4<ruby>人<rt>にん</rt></ruby>の <ruby>話<rt>はなし</rt></ruby>を <ruby>聞<rt>き</rt></ruby>きましょう。 (p.75 · 090–093)</h3>
       <div class="audio-block">
         <div class="audio-block-label">▶ 090–093</div>
-        <div class="audio-row">
-          <span class="audio-row-label">exercise</span>
-          <audio controls preload="none"><source src="../audio/katsudoo/090_9_2_1.mp3" type="audio/mpeg"></audio>
+        <div class="audio-row"><span class="audio-row-label">exercise</span><audio controls preload="none"><source src="../audio/katsudoo/090_9_2_1.mp3" type="audio/mpeg"></audio></div>
+        <div class="track-script track-note">Title announcement only (lesson / section heading) — no script in the book.</div>
+        <div class="audio-row"><span class="audio-row-label">1 お母さん</span><audio controls preload="none"><source src="../audio/katsudoo/track_090_okaasan.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="script" title="Show / hide this script">スクリプト</button><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="audio-row"><span class="audio-row-label">1 (n)</span><audio controls preload="none"><source src="../audio/katsudoo/track_090n_okaasan.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="script" title="Show / hide this script">スクリプト</button><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="track-script"><div class="track-src">スクリプト · p.167 · (n) = same dialogue, slower</div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">お<ruby>正月<rt>しょうがつ</rt></ruby>は まいとし、いそがしいですか。</span><span class="rikai-en">Is New Year busy every year?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">お<ruby>母<rt>かあ</rt></ruby>さん</div><span class="rikai-jp">ええ、いそがしいですよ。<ruby>買<rt>か</rt></ruby>いものとか、りょうりとか、じゅんびが たくさん ありますから。</span><span class="rikai-en">Yes, it's busy. There's lots of preparation — shopping, cooking and so on.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">お<ruby>正月<rt>しょうがつ</rt></ruby>の りょうりですか。</span><span class="rikai-en">New Year's food?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">お<ruby>母<rt>かあ</rt></ruby>さん</div><span class="rikai-jp">はい。<ruby>正月<rt>しょうがつ</rt></ruby>は しんせきが <ruby>来<rt>く</rt></ruby>るので、たくさん つくります。ああ、ことしも たいへん。</span><span class="rikai-en">Yes. Relatives come at New Year, so I make a lot. Oh, it'll be hard work again this year.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">そうですか。</span><span class="rikai-en">I see.</span></div>
         </div>
-        <div class="audio-row"><span class="audio-row-label">1 お母さん</span><audio controls preload="none"><source src="../audio/katsudoo/track_090_okaasan.mp3" type="audio/mpeg"></audio></div>
-        <div class="audio-row"><span class="audio-row-label">1 (n)</span><audio controls preload="none"><source src="../audio/katsudoo/track_090n_okaasan.mp3" type="audio/mpeg"></audio></div>
-        <div class="audio-row"><span class="audio-row-label">2 お父さん</span><audio controls preload="none"><source src="../audio/katsudoo/track_091_otoosan.mp3" type="audio/mpeg"></audio></div>
-        <div class="audio-row"><span class="audio-row-label">2 (n)</span><audio controls preload="none"><source src="../audio/katsudoo/track_091n_otoosan.mp3" type="audio/mpeg"></audio></div>
-        <div class="audio-row"><span class="audio-row-label">3 子ども 16</span><audio controls preload="none"><source src="../audio/katsudoo/track_092_kodomo_16sai.mp3" type="audio/mpeg"></audio></div>
-        <div class="audio-row"><span class="audio-row-label">3 (n)</span><audio controls preload="none"><source src="../audio/katsudoo/track_092n_kodomo_16sai.mp3" type="audio/mpeg"></audio></div>
-        <div class="audio-row"><span class="audio-row-label">4 子ども 11</span><audio controls preload="none"><source src="../audio/katsudoo/track_093_kodomo_11sai.mp3" type="audio/mpeg"></audio></div>
-        <div class="audio-row"><span class="audio-row-label">4 (n)</span><audio controls preload="none"><source src="../audio/katsudoo/track_093n_kodomo_11sai.mp3" type="audio/mpeg"></audio></div>
+        <div class="audio-row"><span class="audio-row-label">2 お父さん</span><audio controls preload="none"><source src="../audio/katsudoo/track_091_otoosan.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="script" title="Show / hide this script">スクリプト</button><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="audio-row"><span class="audio-row-label">2 (n)</span><audio controls preload="none"><source src="../audio/katsudoo/track_091n_otoosan.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="script" title="Show / hide this script">スクリプト</button><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="track-script"><div class="track-src">スクリプト · p.167 · (n) = same dialogue, slower</div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">お<ruby>正月<rt>しょうがつ</rt></ruby>は、どうですか。</span><span class="rikai-en">How is New Year for you?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">お<ruby>父<rt>とう</rt></ruby>さん</div><span class="rikai-jp">そうですね、ちょっと めんどうですね。おおそうじとか、<ruby>正月<rt>しょうがつ</rt></ruby>の かざりつけとか。</span><span class="rikai-en">Well, it's a bit of a hassle. The big clean, the New Year decorations…</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">おおそうじ？</span><span class="rikai-en">The big clean?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">お<ruby>父<rt>とう</rt></ruby>さん</div><span class="rikai-jp">はい。<ruby>正月<rt>しょうがつ</rt></ruby>の まえに、いえじゅうを きれいに そうじします。それから、いえを かざります。</span><span class="rikai-en">Yes. Before New Year we clean the whole house. Then we decorate it.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">そうですか。めんどうですね。</span><span class="rikai-en">I see. That is a hassle.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">お<ruby>父<rt>とう</rt></ruby>さん</div><span class="rikai-jp">ええ、でも たのしいですよ。こどもと いっしょに しますから。</span><span class="rikai-en">Yes, but it's fun. I do it together with the kids.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">じゃあ、たのしいですね。</span><span class="rikai-en">Then it's fun.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">お<ruby>父<rt>とう</rt></ruby>さん</div><span class="rikai-jp">はい。</span><span class="rikai-en">Yes.</span></div>
+        </div>
+        <div class="audio-row"><span class="audio-row-label">3 子ども 16</span><audio controls preload="none"><source src="../audio/katsudoo/track_092_kodomo_16sai.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="script" title="Show / hide this script">スクリプト</button><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="audio-row"><span class="audio-row-label">3 (n)</span><audio controls preload="none"><source src="../audio/katsudoo/track_092n_kodomo_16sai.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="script" title="Show / hide this script">スクリプト</button><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="track-script"><div class="track-src">スクリプト · p.167 · (n) = same dialogue, slower</div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">お<ruby>正月<rt>しょうがつ</rt></ruby>は、どうですか。</span><span class="rikai-en">How is New Year for you?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">こども</div><span class="rikai-jp">ええ、つまらない。わたしは きょうみ、ありません。</span><span class="rikai-en">Boring. I'm not interested.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">どうしてですか。</span><span class="rikai-en">Why?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">こども</div><span class="rikai-jp">だって、はつもうでとか ねんがじょうとか、まいとし まいとし おなじで つまらないです。</span><span class="rikai-en">Because the shrine visit, the New Year's cards… it's the same every single year, so it's boring.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">へえ、そうですか。</span><span class="rikai-en">Oh, really.</span></div>
+        </div>
+        <div class="audio-row"><span class="audio-row-label">4 子ども 11</span><audio controls preload="none"><source src="../audio/katsudoo/track_093_kodomo_11sai.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="script" title="Show / hide this script">スクリプト</button><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="audio-row"><span class="audio-row-label">4 (n)</span><audio controls preload="none"><source src="../audio/katsudoo/track_093n_kodomo_11sai.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="script" title="Show / hide this script">スクリプト</button><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="track-script"><div class="track-src">スクリプト · p.167 · (n) = same dialogue, slower</div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">お<ruby>正月<rt>しょうがつ</rt></ruby>は どうですか。</span><span class="rikai-en">How is New Year for you?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">こども</div><span class="rikai-jp">お<ruby>正月<rt>しょうがつ</rt></ruby>、だいすきです。おとしだまとか、ごちそうとか、たのしい ことが たくさん あります。</span><span class="rikai-en">I love New Year. There are lots of fun things — New Year's money, good food…</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">おとしだま？</span><span class="rikai-en">New Year's money?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">こども</div><span class="rikai-jp">ことし、50000<ruby>円<rt>えん</rt></ruby>（ごまんえん） もらいました。</span><span class="rikai-en">This year I got 50,000 yen.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">50000<ruby>円<rt>えん</rt></ruby>！すごいですねえ。</span><span class="rikai-en">50,000 yen! Amazing.</span></div>
+        </div>
       </div>
       <p class="grammar-meta">(1) 4<ruby>人<rt>にん</rt></ruby>は <ruby>何<rt>なに</rt></ruby>について <ruby>話<rt>はな</rt></ruby>していますか。（p74 a–j）　(2) 4<ruby>人<rt>にん</rt></ruby>は どう <ruby>思<rt>おも</rt></ruby>っていますか。 ア <ruby>楽<rt>たの</rt></ruby>しい ／ イ <ruby>楽<rt>たの</rt></ruby>しくない<span class="exercise-en"> — (1) What are the four talking about? (p.74 a–j) (2) How do they feel? ア fun / イ not fun. Hint words: めんどう (a hassle), つまらない (boring), しんせき (relatives).</span></p>
       <div class="grammar-table-wrap">
@@ -1424,32 +1484,6 @@ footer {
             <tr><td>(2)</td><td>イ <span style="color:var(--muted)">(れい)</span></td><td>ア</td><td>イ</td><td>ア</td></tr>
           </tbody>
         </table>
-      </div>
-      <p class="grammar-meta" style="margin-top:16px;"><strong>スクリプト</strong><span class="exercise-en"> — from こたえとスクリプト p.167</span></p>
-      <div class="rikai-dialogue">
-        <div class="rikai-line"><div class="rikai-speaker">1 A</div><span class="rikai-jp">お<ruby>正月<rt>しょうがつ</rt></ruby>は まいとし、いそがしいですか。</span><span class="rikai-en">Is New Year busy every year?</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">お<ruby>母<rt>かあ</rt></ruby>さん</div><span class="rikai-jp">ええ、いそがしいですよ。<ruby>買<rt>か</rt></ruby>いものとか、りょうりとか、じゅんびが たくさん ありますから。</span><span class="rikai-en">Yes, it's busy. There's lots of preparation — shopping, cooking and so on.</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">お<ruby>正月<rt>しょうがつ</rt></ruby>の りょうりですか。</span><span class="rikai-en">New Year's food?</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">お<ruby>母<rt>かあ</rt></ruby>さん</div><span class="rikai-jp">はい。<ruby>正月<rt>しょうがつ</rt></ruby>は しんせきが <ruby>来<rt>く</rt></ruby>るので、たくさん つくります。ああ、ことしも たいへん。</span><span class="rikai-en">Yes. Relatives come at New Year, so I make a lot. Oh, it'll be hard work again this year.</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">そうですか。</span><span class="rikai-en">I see.</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">2 A</div><span class="rikai-jp">お<ruby>正月<rt>しょうがつ</rt></ruby>は、どうですか。</span><span class="rikai-en">How is New Year for you?</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">お<ruby>父<rt>とう</rt></ruby>さん</div><span class="rikai-jp">そうですね、ちょっと めんどうですね。おおそうじとか、<ruby>正月<rt>しょうがつ</rt></ruby>の かざりつけとか。</span><span class="rikai-en">Well, it's a bit of a hassle. The big clean, the New Year decorations…</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">おおそうじ？</span><span class="rikai-en">The big clean?</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">お<ruby>父<rt>とう</rt></ruby>さん</div><span class="rikai-jp">はい。<ruby>正月<rt>しょうがつ</rt></ruby>の まえに、いえじゅうを きれいに そうじします。それから、いえを かざります。</span><span class="rikai-en">Yes. Before New Year we clean the whole house. Then we decorate it.</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">そうですか。めんどうですね。</span><span class="rikai-en">I see. That is a hassle.</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">お<ruby>父<rt>とう</rt></ruby>さん</div><span class="rikai-jp">ええ、でも たのしいですよ。こどもと いっしょに しますから。</span><span class="rikai-en">Yes, but it's fun. I do it together with the kids.</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">じゃあ、たのしいですね。</span><span class="rikai-en">Then it's fun.</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">お<ruby>父<rt>とう</rt></ruby>さん</div><span class="rikai-jp">はい。</span><span class="rikai-en">Yes.</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">3 A</div><span class="rikai-jp">お<ruby>正月<rt>しょうがつ</rt></ruby>は、どうですか。</span><span class="rikai-en">How is New Year for you?</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">こども</div><span class="rikai-jp">ええ、つまらない。わたしは きょうみ、ありません。</span><span class="rikai-en">Boring. I'm not interested.</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">どうしてですか。</span><span class="rikai-en">Why?</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">こども</div><span class="rikai-jp">だって、はつもうでとか ねんがじょうとか、まいとし まいとし おなじで つまらないです。</span><span class="rikai-en">Because the shrine visit, the New Year's cards… it's the same every single year, so it's boring.</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">へえ、そうですか。</span><span class="rikai-en">Oh, really.</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">4 A</div><span class="rikai-jp">お<ruby>正月<rt>しょうがつ</rt></ruby>は どうですか。</span><span class="rikai-en">How is New Year for you?</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">こども</div><span class="rikai-jp">お<ruby>正月<rt>しょうがつ</rt></ruby>、だいすきです。おとしだまとか、ごちそうとか、たのしい ことが たくさん あります。</span><span class="rikai-en">I love New Year. There are lots of fun things — New Year's money, good food…</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">おとしだま？</span><span class="rikai-en">New Year's money?</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">こども</div><span class="rikai-jp">ことし、50000<ruby>円<rt>えん</rt></ruby>（ごまんえん） もらいました。</span><span class="rikai-en">This year I got 50,000 yen.</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">50000<ruby>円<rt>えん</rt></ruby>！すごいですねえ。</span><span class="rikai-en">50,000 yen! Amazing.</span></div>
       </div>
     </div>
 
@@ -1479,13 +1513,17 @@ footer {
     </div>
 
     <div class="rikai-page">
-      <h3>2-3 — あなたの <ruby>国<rt>くに</rt></ruby>の <ruby>正月<rt>しょうがつ</rt></ruby>について <ruby>話<rt>はな</rt></ruby>しましょう。 (p.76 · Can-do 25)</h3>
-      <div class="rikai-dialogue">
-        <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp"><ruby>正月<rt>しょうがつ</rt></ruby>／<ruby>正月<rt>しょうがつ</rt></ruby>の じゅんびは どうですか。</span><span class="rikai-en">How is New Year / the New Year preparation?</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">B</div><span class="rikai-jp">いそがしいですよ。<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>とか <ruby>料理<rt>りょうり</rt></ruby>とか じゅんびが たくさん ありますから。</span><span class="rikai-en">It's busy. There's lots of preparation — shopping, cooking and so on.</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp"><ruby>正月<rt>しょうがつ</rt></ruby>の <ruby>料理<rt>りょうり</rt></ruby>ですか。</span><span class="rikai-en">New Year's food?</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">B</div><span class="rikai-jp">はい。<ruby>正月<rt>しょうがつ</rt></ruby>は <ruby>料理<rt>りょうり</rt></ruby>を たくさん <ruby>作<rt>つく</rt></ruby>ります。</span><span class="rikai-en">Yes. At New Year we cook a lot.</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">そうですか。</span><span class="rikai-en">I see.</span></div>
+      <h3>2-3 — あなたの <ruby>国<rt>くに</rt></ruby>の <ruby>正月<rt>しょうがつ</rt></ruby>について <ruby>話<rt>はな</rt></ruby>しましょう。 (p.76 · Can-do 25 · 207)</h3>
+      <div class="audio-block">
+        <div class="audio-block-label">▶ Can-do 25 · 207</div>
+        <div class="audio-row"><span class="audio-row-label">Can-do 25</span><audio controls preload="none"><source src="../audio/katsudoo/track_207_cando25.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="track-script page-text"><div class="track-src">スクリプト · p.152 · also printed on the textbook page</div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp"><ruby>正月<rt>しょうがつ</rt></ruby>／<ruby>正月<rt>しょうがつ</rt></ruby>の じゅんびは どうですか。</span><span class="rikai-en">How is New Year / the New Year preparation?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">B</div><span class="rikai-jp">いそがしいですよ。<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>とか <ruby>料理<rt>りょうり</rt></ruby>とか じゅんびが たくさん ありますから。</span><span class="rikai-en">It's busy. There's lots of preparation — shopping, cooking and so on.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp"><ruby>正月<rt>しょうがつ</rt></ruby>の <ruby>料理<rt>りょうり</rt></ruby>ですか。</span><span class="rikai-en">New Year's food?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">B</div><span class="rikai-jp">はい。<ruby>正月<rt>しょうがつ</rt></ruby>は <ruby>料理<rt>りょうり</rt></ruby>を たくさん <ruby>作<rt>つく</rt></ruby>ります。</span><span class="rikai-en">Yes. At New Year we cook a lot.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">そうですか。</span><span class="rikai-en">I see.</span></div>
+        </div>
       </div>
       <div class="callout" style="margin-top:16px;">
         <strong>〜<ruby>間<rt>かん</rt></ruby></strong> — <ruby>3日間<rt>みっかかん</rt></ruby> ＝ <ruby>3日<rt>みっか</rt></ruby><span class="exercise-en"> — 〜間 = for a period of … (3日間 = for three days)</span><br>
@@ -1497,18 +1535,45 @@ footer {
       <h3>3-1 — <ruby>正月<rt>しょうがつ</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みについて 4<ruby>人<rt>にん</rt></ruby>の <ruby>話<rt>はなし</rt></ruby>を <ruby>聞<rt>き</rt></ruby>きましょう。 (pp.76–77 · 094–097)</h3>
       <div class="audio-block">
         <div class="audio-block-label">▶ 094–097</div>
-        <div class="audio-row">
-          <span class="audio-row-label">exercise</span>
-          <audio controls preload="none"><source src="../audio/katsudoo/094_9_3_1.mp3" type="audio/mpeg"></audio>
+        <div class="audio-row"><span class="audio-row-label">exercise</span><audio controls preload="none"><source src="../audio/katsudoo/094_9_3_1.mp3" type="audio/mpeg"></audio></div>
+        <div class="track-script track-note">Title announcement only (lesson / section heading) — no script in the book.</div>
+        <div class="audio-row"><span class="audio-row-label">1 カーラ</span><audio controls preload="none"><source src="../audio/katsudoo/track_094_kaara_san.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="script" title="Show / hide this script">スクリプト</button><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="audio-row"><span class="audio-row-label">1 (n)</span><audio controls preload="none"><source src="../audio/katsudoo/track_094n_kaara_san.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="script" title="Show / hide this script">スクリプト</button><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="track-script"><div class="track-src">スクリプト · p.168 · (n) = same dialogue, slower</div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">カーラさん、<ruby>正月<rt>しょうがつ</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みは どう していましたか。</span><span class="rikai-en">Carla, what did you do over the New Year holiday?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">カーラ</div><span class="rikai-jp">お<ruby>正月<rt>しょうがつ</rt></ruby>は ずっと フランスに かえってました。</span><span class="rikai-en">I was back in France the whole New Year.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">ああ、そうですか。どうでしたか、フランスは。</span><span class="rikai-en">Oh, really? How was France?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">カーラ</div><span class="rikai-jp">はい、ひさしぶりに おやや しんせきに <ruby>会<rt>あ</rt></ruby>えて、よかったです。</span><span class="rikai-en">It was great to be able to see my parents and relatives after so long.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">そうですか。</span><span class="rikai-en">I see.</span></div>
         </div>
-        <div class="audio-row"><span class="audio-row-label">1 カーラ</span><audio controls preload="none"><source src="../audio/katsudoo/track_094_kaara_san.mp3" type="audio/mpeg"></audio></div>
-        <div class="audio-row"><span class="audio-row-label">1 (n)</span><audio controls preload="none"><source src="../audio/katsudoo/track_094n_kaara_san.mp3" type="audio/mpeg"></audio></div>
-        <div class="audio-row"><span class="audio-row-label">2 キム</span><audio controls preload="none"><source src="../audio/katsudoo/track_095_kimu_san.mp3" type="audio/mpeg"></audio></div>
-        <div class="audio-row"><span class="audio-row-label">2 (n)</span><audio controls preload="none"><source src="../audio/katsudoo/track_095n_kimu_san.mp3" type="audio/mpeg"></audio></div>
-        <div class="audio-row"><span class="audio-row-label">3 シン</span><audio controls preload="none"><source src="../audio/katsudoo/track_096_shin_san.mp3" type="audio/mpeg"></audio></div>
-        <div class="audio-row"><span class="audio-row-label">3 (n)</span><audio controls preload="none"><source src="../audio/katsudoo/track_096n_shin_san.mp3" type="audio/mpeg"></audio></div>
-        <div class="audio-row"><span class="audio-row-label">4 よしだ</span><audio controls preload="none"><source src="../audio/katsudoo/track_097_yoshida_san.mp3" type="audio/mpeg"></audio></div>
-        <div class="audio-row"><span class="audio-row-label">4 (n)</span><audio controls preload="none"><source src="../audio/katsudoo/track_097n_yoshida_san.mp3" type="audio/mpeg"></audio></div>
+        <div class="audio-row"><span class="audio-row-label">2 キム</span><audio controls preload="none"><source src="../audio/katsudoo/track_095_kimu_san.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="script" title="Show / hide this script">スクリプト</button><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="audio-row"><span class="audio-row-label">2 (n)</span><audio controls preload="none"><source src="../audio/katsudoo/track_095n_kimu_san.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="script" title="Show / hide this script">スクリプト</button><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="track-script"><div class="track-src">スクリプト · p.168 · (n) = same dialogue, slower</div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">キムさん、お<ruby>正月<rt>しょうがつ</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みは どう してましたか。</span><span class="rikai-en">Kim, what did you do over the New Year holiday?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">キム</div><span class="rikai-jp">ことしは いもうとが かんこくから あそびに <ruby>来<rt>き</rt></ruby>てたので、<ruby>東京<rt>とうきょう</rt></ruby>に いました。</span><span class="rikai-en">This year my younger sister was visiting from Korea, so I stayed in Tokyo.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">そうですか。いもうとさんと いっしょで、よかったですね。</span><span class="rikai-en">I see. How nice to be with your sister.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">キム</div><span class="rikai-jp">はい、<ruby>東京<rt>とうきょう</rt></ruby>を あちこち あんないできて、よかったです。</span><span class="rikai-en">Yes, it was great to be able to show her around all over Tokyo.</span></div>
+        </div>
+        <div class="audio-row"><span class="audio-row-label">3 シン</span><audio controls preload="none"><source src="../audio/katsudoo/track_096_shin_san.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="script" title="Show / hide this script">スクリプト</button><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="audio-row"><span class="audio-row-label">3 (n)</span><audio controls preload="none"><source src="../audio/katsudoo/track_096n_shin_san.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="script" title="Show / hide this script">スクリプト</button><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="track-script"><div class="track-src">スクリプト · p.168 · (n) = same dialogue, slower</div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">シンさん、お<ruby>正月<rt>しょうがつ</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みは どう してましたか。</span><span class="rikai-en">Singh, what did you do over the New Year holiday?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">シン</div><span class="rikai-jp"><ruby>休<rt>やす</rt></ruby>みが みじかかったので、うちで ごろごろしてました。</span><span class="rikai-en">The holiday was short, so I lazed around at home.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">え？<ruby>休<rt>やす</rt></ruby>みは なんにちぐらいでしたか。</span><span class="rikai-en">Huh? About how many days off did you have?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">シン</div><span class="rikai-jp">ことしは <ruby>3日<rt>みっか</rt></ruby>かんしか ありませんでした。</span><span class="rikai-en">This year I only had three days.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">え、<ruby>3日<rt>みっか</rt></ruby>？</span><span class="rikai-en">What, three days?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">シン</div><span class="rikai-jp">ええ。でも、インドえいがの DVD が たくさん <ruby>見<rt>み</rt></ruby>れて、よかったですよ。</span><span class="rikai-en">Yes. But it was nice to be able to watch lots of Indian film DVDs.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">そうですか。</span><span class="rikai-en">I see.</span></div>
+        </div>
+        <div class="audio-row"><span class="audio-row-label">4 よしだ</span><audio controls preload="none"><source src="../audio/katsudoo/track_097_yoshida_san.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="script" title="Show / hide this script">スクリプト</button><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="audio-row"><span class="audio-row-label">4 (n)</span><audio controls preload="none"><source src="../audio/katsudoo/track_097n_yoshida_san.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="script" title="Show / hide this script">スクリプト</button><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="track-script"><div class="track-src">スクリプト · p.168 · (n) = same dialogue, slower</div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">よしださん、<ruby>正月<rt>しょうがつ</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みは どうでしたか。</span><span class="rikai-en">Yoshida-san, how was your New Year holiday?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">よしだ</div><span class="rikai-jp">かぞくで ホンコンに りょこうに <ruby>行<rt>い</rt></ruby>ってました。</span><span class="rikai-en">I went on a family trip to Hong Kong.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">わあ、ホンコンりょこうですか。どのぐらい？</span><span class="rikai-en">Wow, a trip to Hong Kong! For how long?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">よしだ</div><span class="rikai-jp"><ruby>4日<rt>よっか</rt></ruby>かん（よっかかん）です。<ruby>休<rt>やす</rt></ruby>みが <ruby>4日<rt>よっか</rt></ruby>かんしか とれませんでしたから。でも、つまや こどもと いっしょに すごせて、よかったです。</span><span class="rikai-en">Four days. I could only get four days off. But it was good to be able to spend time with my wife and kids.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">そうですか。</span><span class="rikai-en">I see.</span></div>
+        </div>
       </div>
       <p class="grammar-meta">(1) 4<ruby>人<rt>にん</rt></ruby>は <ruby>正月<rt>しょうがつ</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みに どこに いましたか。 a フランス　b ホンコン　c <ruby>東京<rt>とうきょう</rt></ruby>　d <ruby>自分<rt>じぶん</rt></ruby>の <ruby>家<rt>いえ</rt></ruby><span class="exercise-en"> — (1) Where were the four during the New Year holiday? a France · b Hong Kong · c Tokyo · d their own home</span></p>
       <p class="grammar-meta">(2) <ruby>何<rt>なに</rt></ruby>を しましたか。（p.77 の え e–h）<span class="exercise-en"> — (2) What did they do? (pictures on p.77: e hugging family/relatives · f bus tour in Hong Kong · g showing someone around the city · h lazing at home with DVDs)</span></p>
@@ -1520,30 +1585,6 @@ footer {
             <tr><td>(2)</td><td>e <span style="color:var(--muted)">(れい)</span></td><td>g</td><td>h</td><td>f</td></tr>
           </tbody>
         </table>
-      </div>
-      <p class="grammar-meta" style="margin-top:16px;"><strong>スクリプト</strong><span class="exercise-en"> — from こたえとスクリプト p.168</span></p>
-      <div class="rikai-dialogue">
-        <div class="rikai-line"><div class="rikai-speaker">1 A</div><span class="rikai-jp">カーラさん、<ruby>正月<rt>しょうがつ</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みは どう していましたか。</span><span class="rikai-en">Carla, what did you do over the New Year holiday?</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">カーラ</div><span class="rikai-jp">お<ruby>正月<rt>しょうがつ</rt></ruby>は ずっと フランスに かえってました。</span><span class="rikai-en">I was back in France the whole New Year.</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">ああ、そうですか。どうでしたか、フランスは。</span><span class="rikai-en">Oh, really? How was France?</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">カーラ</div><span class="rikai-jp">はい、ひさしぶりに おやや しんせきに <ruby>会<rt>あ</rt></ruby>えて、よかったです。</span><span class="rikai-en">It was great to be able to see my parents and relatives after so long.</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">そうですか。</span><span class="rikai-en">I see.</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">2 A</div><span class="rikai-jp">キムさん、お<ruby>正月<rt>しょうがつ</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みは どう してましたか。</span><span class="rikai-en">Kim, what did you do over the New Year holiday?</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">キム</div><span class="rikai-jp">ことしは いもうとが かんこくから あそびに <ruby>来<rt>き</rt></ruby>てたので、<ruby>東京<rt>とうきょう</rt></ruby>に いました。</span><span class="rikai-en">This year my younger sister was visiting from Korea, so I stayed in Tokyo.</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">そうですか。いもうとさんと いっしょで、よかったですね。</span><span class="rikai-en">I see. How nice to be with your sister.</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">キム</div><span class="rikai-jp">はい、<ruby>東京<rt>とうきょう</rt></ruby>を あちこち あんないできて、よかったです。</span><span class="rikai-en">Yes, it was great to be able to show her around all over Tokyo.</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">3 A</div><span class="rikai-jp">シンさん、お<ruby>正月<rt>しょうがつ</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みは どう してましたか。</span><span class="rikai-en">Singh, what did you do over the New Year holiday?</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">シン</div><span class="rikai-jp"><ruby>休<rt>やす</rt></ruby>みが みじかかったので、うちで ごろごろしてました。</span><span class="rikai-en">The holiday was short, so I lazed around at home.</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">え？<ruby>休<rt>やす</rt></ruby>みは なんにちぐらいでしたか。</span><span class="rikai-en">Huh? About how many days off did you have?</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">シン</div><span class="rikai-jp">ことしは <ruby>3日<rt>みっか</rt></ruby>かんしか ありませんでした。</span><span class="rikai-en">This year I only had three days.</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">え、<ruby>3日<rt>みっか</rt></ruby>？</span><span class="rikai-en">What, three days?</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">シン</div><span class="rikai-jp">ええ。でも、インドえいがの DVD が たくさん <ruby>見<rt>み</rt></ruby>れて、よかったですよ。</span><span class="rikai-en">Yes. But it was nice to be able to watch lots of Indian film DVDs.</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">そうですか。</span><span class="rikai-en">I see.</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">4 A</div><span class="rikai-jp">よしださん、<ruby>正月<rt>しょうがつ</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みは どうでしたか。</span><span class="rikai-en">Yoshida-san, how was your New Year holiday?</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">よしだ</div><span class="rikai-jp">かぞくで ホンコンに りょこうに <ruby>行<rt>い</rt></ruby>ってました。</span><span class="rikai-en">I went on a family trip to Hong Kong.</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">わあ、ホンコンりょこうですか。どのぐらい？</span><span class="rikai-en">Wow, a trip to Hong Kong! For how long?</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">よしだ</div><span class="rikai-jp"><ruby>4日<rt>よっか</rt></ruby>かん（よっかかん）です。<ruby>休<rt>やす</rt></ruby>みが <ruby>4日<rt>よっか</rt></ruby>かんしか とれませんでしたから。でも、つまや こどもと いっしょに すごせて、よかったです。</span><span class="rikai-en">Four days. I could only get four days off. But it was good to be able to spend time with my wife and kids.</span></div>
-        <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">そうですか。</span><span class="rikai-en">I see.</span></div>
       </div>
     </div>
 
@@ -1584,15 +1625,22 @@ footer {
     </div>
 
     <div class="rikai-page">
-      <h3>3 — <ruby>正月<rt>しょうがつ</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みの あとで <ruby>友<rt>とも</rt></ruby>だちと <ruby>話<rt>はな</rt></ruby>しましょう。 (p.78 · Can-do 26)</h3>
+      <h3>3 — <ruby>正月<rt>しょうがつ</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みの あとで <ruby>友<rt>とも</rt></ruby>だちと <ruby>話<rt>はな</rt></ruby>しましょう。 (p.78 · Can-do 26 · 208)</h3>
       <p class="grammar-meta">Model conversation (script → p.152). Swap the boxed parts for your own New Year / holiday: where you were, what was good, how many days off.<span class="exercise-en"> — Talk with a friend after the New Year holidays. No answer key — this is a speaking task.</span></p>
-      <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">あけまして おめでとうございます。</span><span class="rikai-en">Happy New Year!</span></div>
-      <div class="rikai-line"><div class="rikai-speaker">B</div><span class="rikai-jp">あけまして おめでとうございます。</span><span class="rikai-en">Happy New Year!</span></div>
-      <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp"><span class="hl">お<ruby>正月<rt>しょうがつ</rt></ruby>の <ruby>休<rt>やす</rt></ruby>み</span>は どう してましたか。</span><span class="rikai-en">What did you do over the New Year holidays?</span></div>
-      <div class="rikai-line"><div class="rikai-speaker">B</div><span class="rikai-jp"><span class="hl">ずっと フランスに かえってました</span>。</span><span class="rikai-en">I was back home in France the whole time.</span></div>
-      <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">ああ、そうですか。どうでしたか。</span><span class="rikai-en">Oh, really? How was it?</span></div>
-      <div class="rikai-line"><div class="rikai-speaker">B</div><span class="rikai-jp"><span class="hl">おやに <ruby>会<rt>あ</rt></ruby>えて</span>、よかったです。</span><span class="rikai-en">It was good to be able to see my parents.</span></div>
-      <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">そうですか。それは よかったですね。</span><span class="rikai-en">I see. That's nice.</span></div>
+      <div class="audio-block">
+        <div class="audio-block-label">▶ Can-do 26 · 208</div>
+        <div class="audio-row"><span class="audio-row-label">Can-do 26</span><audio controls preload="none"><source src="../audio/katsudoo/track_208_cando26.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="track-script page-text"><div class="track-src">スクリプト · p.152 · also printed on the textbook page</div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">あけまして おめでとうございます。</span><span class="rikai-en">Happy New Year!</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">B</div><span class="rikai-jp">あけまして おめでとうございます。</span><span class="rikai-en">Happy New Year!</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp"><span class="hl">お<ruby>正月<rt>しょうがつ</rt></ruby>の <ruby>休<rt>やす</rt></ruby>み</span>は どう してましたか。</span><span class="rikai-en">What did you do over the New Year holidays?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">B</div><span class="rikai-jp"><span class="hl">ずっと フランスに かえってました</span>。</span><span class="rikai-en">I was back home in France the whole time.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">ああ、そうですか。どうでしたか。</span><span class="rikai-en">Oh, really? How was it?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">B</div><span class="rikai-jp"><span class="hl">おやに <ruby>会<rt>あ</rt></ruby>えて</span>、よかったです。</span><span class="rikai-en">It was good to be able to see my parents.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">そうですか。それは よかったですね。</span><span class="rikai-en">I see. That's nice.</span></div>
+        </div>
+      </div>
+      <p class="grammar-meta" style="margin-top:12px;">p.78 の つづき（<ruby>音声<rt>おんせい</rt></ruby>なし）<span class="exercise-en"> — continuation on p.78 (not in the audio)</span></p>
       <div class="rikai-line"><div class="rikai-speaker">B</div><span class="rikai-jp"><ruby>休<rt>やす</rt></ruby>みは どのぐらい ありましたか。</span><span class="rikai-en">How long was your holiday?</span></div>
       <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp"><span class="hl"><ruby>3日間<rt>みっかかん</rt></ruby></span> しか ありませんでした。</span><span class="rikai-en">I only had three days.</span></div>
       <div class="callout" style="margin-top:16px;">
@@ -1607,7 +1655,6 @@ footer {
 
 </div><!-- end container -->
 
-<button class="toggle-translations" onclick="document.body.classList.toggle('translations-visible');this.textContent=document.body.classList.contains('translations-visible')?'EN ✓':'EN'">EN</button>
 
 <script>
 function saveCheckbox(id, checked) {
@@ -1620,6 +1667,44 @@ function saveCheckbox(id, checked) {
       if (el && localStorage.getItem(id) === '1') el.checked = true;
     } catch(e) {}
   }
+})();
+</script>
+<script>
+// per-track toggles: the buttons in an audio row control the next .track-script
+(function(){
+  function scriptFor(btn){var el=btn.closest('.audio-row');while(el&&!(el.classList&&el.classList.contains('track-script')))el=el.nextElementSibling;return el;}
+  function sync(){
+    var sOn=document.body.classList.contains('scripts-visible'),eOn=document.body.classList.contains('translations-visible');
+    document.querySelectorAll('.track-script').forEach(function(t){t.classList.toggle('open',sOn);t.classList.toggle('en-open',eOn);});
+    document.querySelectorAll('.tt-btn').forEach(function(b){b.classList.toggle('on',b.dataset.t==='en'?eOn:sOn);});
+  }
+  document.addEventListener('click',function(e){
+    var b=e.target.closest('.tt-btn');
+    if(b){var t=scriptFor(b);if(!t)return;var cls=b.dataset.t==='en'?'en-open':'open';var on=t.classList.toggle(cls);
+      var row=b.closest('.audio-row'),el=row;while(el&&el.previousElementSibling&&el.previousElementSibling.classList.contains('audio-row'))el=el.previousElementSibling;
+      for(;el&&el!==t;el=el.nextElementSibling)el.querySelectorAll('.tt-btn[data-t="'+b.dataset.t+'"]').forEach(function(x){x.classList.toggle('on',on);});
+      return;}
+  });
+  sync();
+})();
+</script>
+<script>
+// per-text EN buttons: every block with an English translation gets its own toggle
+(function(){
+  function btn(target){var b=document.createElement('button');b.className='tt-btn en-btn';b.textContent='EN';b.title='Show / hide the English';
+    b.onclick=function(){b.classList.toggle('on',target.classList.toggle('en-open'));};return b;}
+  var units=[];
+  document.querySelectorAll('.example-en,.rikai-en,.exercise-en,.dialogue-en').forEach(function(e){
+    if(e.closest('.track-script'))return;  // audio scripts have their own per-track buttons
+    var u=e.closest('.example-item,.exercise-item,.dialogue-line,.rikai-line,.callout,p,li,.info-card');
+    if(u&&units.indexOf(u)<0)units.push(u);
+  });
+  units.forEach(function(u){(u.querySelector('.ai-audio')||(u.classList.contains('dialogue-line')?u.lastElementChild:u)).appendChild(btn(u));});
+  document.querySelectorAll('table').forEach(function(t){
+    if(!t.querySelector('.kanji-en-col'))return;
+    var row=document.createElement('div');row.className='en-btn-row';row.appendChild(btn(t));
+    var w=t.closest('.grammar-table-wrap')||t;w.parentNode.insertBefore(row,w);
+  });
 })();
 </script>
 <script src="../../assets/nav-tree.js"></script>
