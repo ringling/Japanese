@@ -1,0 +1,1830 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>だい9か しゅくだい · 2026年12月14日</title>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;700&family=Noto+Serif+JP:wght@400;500;700&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #1a1a1a;
+  --ink-soft: #3a3a3a;
+  --paper: #f4efe6;
+  --paper-soft: #ebe4d6;
+  --paper-deep: #e2d9c4;
+  --rule: #c9bfa9;
+  --rule-soft: #d8cfb9;
+  --accent: #8b1a1a;
+  --accent-soft: #b85c5c;
+  --muted: #6b6357;
+  --gold: #b8893d;
+  --grammar: #3a5a7a;
+  --grammar-bg: #d4dce4;
+  --done: #5a7a3a;
+  --done-bg: #d8e0c4;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-weight: 300;
+  line-height: 1.7;
+  padding: 50px 32px;
+  background-image:
+    radial-gradient(circle at 15% 25%, rgba(139, 26, 26, 0.03) 0%, transparent 40%),
+    radial-gradient(circle at 85% 75%, rgba(184, 137, 61, 0.04) 0%, transparent 50%);
+}
+
+.container { max-width: 880px; margin: 0 auto; }
+
+/* ====== Nav ====== */
+.page-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+  margin-bottom: 40px;
+  border-bottom: 1px solid var(--rule);
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+.page-nav a { color: var(--accent); text-decoration: none; text-transform: uppercase; }
+.page-nav a:hover { text-decoration: underline; }
+.page-nav .center { color: var(--muted); }
+
+/* ====== Masthead ====== */
+.masthead {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: end;
+  gap: 30px;
+  border-bottom: 2px solid var(--ink);
+  padding-bottom: 20px;
+  margin-bottom: 40px;
+}
+.masthead-mark {
+  font-family: 'Shippori Mincho', serif;
+  font-size: 80px;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 0.85;
+  letter-spacing: -4px;
+}
+.masthead-title h1 {
+  font-family: 'Shippori Mincho', serif;
+  font-size: 32px;
+  font-weight: 500;
+  letter-spacing: -1px;
+  line-height: 1.1;
+  margin-bottom: 6px;
+}
+.masthead-title .sub {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  color: var(--muted);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.masthead-meta {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  color: var(--muted);
+  letter-spacing: 1.5px;
+  text-align: right;
+  text-transform: uppercase;
+  line-height: 1.8;
+}
+
+/* ====== Section ====== */
+section { margin-bottom: 56px; }
+
+.section-head {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: baseline;
+  gap: 20px;
+  padding-bottom: 14px;
+  margin-bottom: 28px;
+  border-bottom: 1px solid var(--rule);
+}
+.section-num {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  color: var(--accent);
+  letter-spacing: 2px;
+  font-weight: 500;
+}
+.section-head h2 {
+  font-family: 'Shippori Mincho', serif;
+  font-size: 26px;
+  font-weight: 500;
+}
+
+/* ====== Info grid ====== */
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+}
+.info-card {
+  background: var(--paper-soft);
+  border: 1px solid var(--rule);
+  padding: 18px 20px;
+}
+.info-card-label {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+.info-card-body {
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--ink-soft);
+}
+.info-card-body strong { font-weight: 500; color: var(--ink); }
+.info-card .checkbox-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 4px 0;
+  font-size: 13px;
+}
+.info-card .checkbox-item input[type="checkbox"] {
+  margin-top: 3px;
+  accent-color: var(--accent);
+  flex-shrink: 0;
+}
+
+/* ====== Resource links ====== */
+.link-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.link-card {
+  background: var(--paper-soft);
+  border: 1px solid var(--rule);
+  padding: 14px 18px;
+}
+.link-card-label {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+.link-card a {
+  display: block;
+  font-size: 12px;
+  color: var(--grammar);
+  text-decoration: none;
+  word-break: break-all;
+  line-height: 1.5;
+  margin-bottom: 3px;
+}
+.link-card a:hover { text-decoration: underline; }
+.link-card .link-note {
+  font-size: 11px;
+  color: var(--muted);
+  font-style: italic;
+  margin-top: 4px;
+}
+
+/* ====== Grammar ====== */
+.grammar-pattern { margin-bottom: 44px; }
+.grammar-pattern h3 {
+  font-family: 'Shippori Mincho', serif;
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 14px;
+  color: var(--ink);
+}
+.pattern-box {
+  background: var(--grammar-bg);
+  border: 1px solid var(--grammar);
+  padding: 18px 24px;
+  margin: 16px 0 18px;
+  text-align: center;
+}
+.pattern-formula {
+  font-family: 'Noto Serif JP', 'Shippori Mincho', serif;
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--grammar);
+  margin-bottom: 6px;
+  line-height: 1.6;
+}
+.pattern-gloss {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.grammar-meta {
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--ink-soft);
+  margin-bottom: 10px;
+}
+.grammar-meta strong { font-weight: 500; color: var(--ink); }
+.formation-list {
+  list-style: none;
+  margin: 10px 0 18px 0;
+  background: var(--paper-soft);
+  border: 1px solid var(--rule);
+  padding: 14px 18px;
+}
+.formation-list li {
+  font-size: 14px;
+  padding: 4px 0;
+  border-bottom: 1px dashed var(--rule-soft);
+  color: var(--ink-soft);
+}
+.formation-list li:last-child { border-bottom: none; }
+.formation-list .jp {
+  font-family: 'Noto Serif JP', 'Shippori Mincho', serif;
+  font-size: 16px;
+  color: var(--grammar);
+}
+.examples-block { margin-top: 14px; }
+.examples-block h4 {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+.example-item {
+  padding: 10px 0;
+  border-bottom: 1px dashed var(--rule-soft);
+}
+.example-item:last-child { border-bottom: none; }
+.example-jp {
+  font-family: 'Noto Serif JP', 'Shippori Mincho', serif;
+  font-size: 17px;
+  line-height: 1.8;
+  color: var(--ink);
+  display: block;
+  margin-bottom: 2px;
+}
+.example-en {
+  font-size: 13px;
+  color: var(--muted);
+  font-style: italic;
+}
+
+/* ====== Callout ====== */
+.callout {
+  background: var(--paper-soft);
+  border-left: 3px solid var(--gold);
+  padding: 14px 20px;
+  margin: 14px 0;
+  font-size: 14px;
+  color: var(--ink-soft);
+  line-height: 1.7;
+}
+.callout strong { font-weight: 500; color: var(--ink); }
+.callout a { color: var(--grammar); }
+
+/* ====== Dialogue (かいわ) ====== */
+.dialogue-line {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px dashed var(--rule-soft);
+  align-items: start;
+}
+.dialogue-line:last-child { border-bottom: none; }
+.speaker {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  padding-top: 4px;
+  font-weight: 500;
+}
+.utterance {
+  font-family: 'Noto Serif JP', 'Shippori Mincho', serif;
+  font-size: 17px;
+  line-height: 1.8;
+  color: var(--ink);
+}
+
+/* ====== りかい sections ====== */
+.rikai-page { margin-bottom: 48px; }
+.rikai-page h3 {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule-soft);
+}
+.rikai-section-label {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 12px;
+  color: var(--muted);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.rikai-section-label .badge {
+  font-size: 10px;
+  padding: 2px 8px;
+  border-radius: 2px;
+  font-weight: 500;
+}
+.badge-review { background: var(--paper-deep); color: var(--muted); border: 1px solid var(--rule); }
+.badge-new { background: var(--done-bg); color: var(--done); border: 1px solid var(--done); }
+
+.rikai-dialogue {
+  background: var(--paper-soft);
+  border-left: 3px solid var(--accent);
+  padding: 20px 24px;
+  margin-bottom: 20px;
+}
+.rikai-line { margin-bottom: 16px; }
+.rikai-line:last-child { margin-bottom: 0; }
+.rikai-speaker {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  color: var(--accent);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+.rikai-jp {
+  font-family: 'Noto Serif JP', 'Shippori Mincho', serif;
+  font-size: 17px;
+  line-height: 1.8;
+  color: var(--ink);
+  display: block;
+  margin-bottom: 2px;
+}
+.rikai-en {
+  font-size: 13px;
+  color: var(--muted);
+  font-style: italic;
+}
+
+.exercise-item {
+  background: var(--paper-soft);
+  border: 1px solid var(--rule);
+  padding: 16px 20px;
+  margin-bottom: 10px;
+}
+.exercise-num {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  color: var(--accent);
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+.exercise-context {
+  font-family: 'Noto Serif JP', 'Shippori Mincho', serif;
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+.exercise-answer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+}
+.answer-arrow {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  color: var(--muted);
+}
+.answer-val {
+  font-family: 'Noto Serif JP', 'Shippori Mincho', serif;
+  font-size: 16px;
+  color: var(--done);
+  font-weight: 500;
+}
+.exercise-en {
+  font-size: 12px;
+  color: var(--muted);
+  font-style: italic;
+  margin-top: 6px;
+}
+
+/* ====== Tables ====== */
+.grammar-table-wrap {
+  border: 1px solid var(--rule);
+  overflow: hidden;
+  margin: 14px 0;
+}
+.grammar-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.grammar-table th {
+  background: var(--paper-deep);
+  padding: 9px 14px;
+  text-align: left;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 500;
+  border-bottom: 1px solid var(--rule);
+}
+.grammar-table td {
+  padding: 9px 14px;
+  border-bottom: 1px solid var(--rule-soft);
+  vertical-align: top;
+  line-height: 1.6;
+}
+.grammar-table tr:last-child td { border-bottom: none; }
+.grammar-table .pattern-col {
+  font-family: 'Noto Serif JP', 'Shippori Mincho', serif;
+  font-size: 14px;
+  width: 180px;
+}
+.grammar-table .answer-col {
+  font-family: 'Noto Serif JP', 'Shippori Mincho', serif;
+  font-size: 16px;
+  color: var(--done);
+  font-weight: 500;
+  width: 80px;
+  text-align: center;
+}
+.grammar-table .en-col {
+  font-size: 12px;
+  color: var(--muted);
+  font-style: italic;
+}
+
+/* ====== Translation toggle ====== */
+.example-en,
+.rikai-en,
+.exercise-en,
+.dialogue-en { display: none; }
+
+body.translations-visible .example-en,
+body.translations-visible .rikai-en,
+body.translations-visible .exercise-en,
+body.translations-visible .dialogue-en { display: block; }
+
+.dialogue-en {
+  font-size: 13px;
+  color: var(--muted);
+  font-style: italic;
+  margin-top: 2px;
+}
+
+.toggle-translations {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 100;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  background: var(--paper-deep);
+  border: 1px solid var(--rule);
+  color: var(--muted);
+  padding: 8px 14px;
+  cursor: pointer;
+  border-radius: 3px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+}
+.toggle-translations:hover { background: var(--paper-soft); color: var(--accent); border-color: var(--accent-soft); }
+body.translations-visible .toggle-translations { background: var(--done-bg); color: var(--done); border-color: var(--done); }
+
+/* ====== Audio block ====== */
+.audio-block {
+  margin: 6px 0 18px;
+  border: 1px solid var(--rule);
+  overflow: hidden;
+}
+.audio-block-label {
+  background: var(--paper-deep);
+  padding: 8px 14px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 500;
+  border-bottom: 1px solid var(--rule);
+}
+.audio-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 14px;
+  border-bottom: 1px solid var(--rule-soft);
+}
+.audio-row:last-child { border-bottom: none; }
+.audio-row-label {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  color: var(--muted);
+  width: 80px;
+  flex-shrink: 0;
+  letter-spacing: 0.5px;
+}
+.audio-row audio { flex: 1; height: 28px; }
+
+/* ====== Section nav pills ====== */
+.section-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: -16px 0 48px;
+}
+.section-nav a {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: var(--paper-soft);
+  border: 1px solid var(--rule);
+  padding: 5px 12px;
+  text-decoration: none;
+  border-radius: 2px;
+}
+.section-nav a:hover {
+  background: var(--paper-deep);
+  border-color: var(--accent-soft);
+}
+
+/* Choice annotations inside exercise-en */
+.opts { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-bottom: 4px; }
+.opt-ok  { color: var(--done); font-style: normal; }
+.opt-no  { color: var(--accent-soft); text-decoration: line-through; font-style: normal; }
+
+/* Kanji table meaning column */
+.kanji-en-col { display: none; }
+body.translations-visible .kanji-en-col { display: table-cell; font-style: italic; color: var(--muted); }
+
+/* Volunteer table */
+.vol-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.vol-table th {
+  background: var(--paper-deep);
+  padding: 8px 12px;
+  text-align: left;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 500;
+  border-bottom: 1px solid var(--rule);
+  border-right: 1px solid var(--rule-soft);
+}
+.vol-table td {
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--rule-soft);
+  border-right: 1px solid var(--rule-soft);
+  vertical-align: middle;
+  line-height: 1.5;
+}
+.vol-table td:last-child, .vol-table th:last-child { border-right: none; }
+.vol-table tr:last-child td { border-bottom: none; }
+.vol-table .jp-cell {
+  font-family: 'Noto Serif JP', 'Shippori Mincho', serif;
+  font-size: 14px;
+}
+.vol-table .ans-ok { color: var(--done); font-weight: 500; font-size: 16px; text-align: center; }
+.vol-table .ans-no { color: var(--accent-soft); font-weight: 500; font-size: 16px; text-align: center; }
+.vol-table .person-name {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 14px;
+  font-weight: 500;
+}
+.vol-table .en-hint { font-size: 11px; color: var(--muted); font-style: italic; display: block; }
+
+footer {
+  margin-top: 60px;
+  padding-top: 20px;
+  border-top: 1px solid var(--rule);
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  color: var(--muted);
+  letter-spacing: 0.5px;
+  text-align: center;
+  line-height: 1.8;
+}
+
+@media (max-width: 700px) {
+  body { padding: 30px 18px; }
+  .masthead { grid-template-columns: 1fr; gap: 16px; }
+  .masthead-meta { text-align: left; }
+  .info-grid { grid-template-columns: 1fr; }
+  .link-grid { grid-template-columns: 1fr; }
+  .dialogue-line { grid-template-columns: 70px 1fr; gap: 10px; }
+  .section-head { gap: 12px; }
+}
+.ai-audio { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 8px 0 2px; }
+.example-audio { display: block; width: 100%; max-width: 360px; height: 32px; }
+.ai-tag { font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); border: 1px dashed var(--rule); padding: 2px 8px; border-radius: 2px; white-space: nowrap; }
+.rikai-jp .hl { background: var(--paper-deep); padding: 0 3px; border-radius: 2px; }
+.track-script { margin: 2px 0 14px 12px; padding: 8px 14px; border-left: 2px solid var(--rule); }
+.track-script .rikai-line { margin-bottom: 6px; }
+.track-src { font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
+.track-note { font-size: 13px; color: var(--muted); font-style: italic; }
+.track-script:not(.track-note) { display: none; }
+body.scripts-visible .track-script:not(.track-note) { display: block; }
+.track-script.page-text { display: block; }
+.track-script.open { display: block; }
+.track-script.en-open .rikai-en { display: block; }
+.tt-btns { display: flex; gap: 4px; flex-shrink: 0; }
+.tt-btn { font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 1px; padding: 3px 8px; border: 1px solid var(--rule); background: var(--paper-soft); color: var(--muted); cursor: pointer; border-radius: 2px; }
+.tt-btn:hover { color: var(--accent); border-color: var(--accent-soft); }
+.tt-btn.on { background: var(--done-bg); color: var(--done); border-color: var(--done); }
+.en-open .example-en, .en-open .rikai-en, .en-open .exercise-en, .en-open .dialogue-en { display: block; }
+table.en-open .kanji-en-col { display: table-cell; font-style: italic; color: var(--muted); }
+.en-btn { margin: 6px 0 0 0; vertical-align: middle; }
+.ai-audio > .en-btn { margin: 0; }
+p > .en-btn, .callout > .en-btn { margin-left: 8px; }
+.en-btn-row { margin: 0 0 6px; }
+.toggle-scripts { right: 92px; }
+body.scripts-visible .toggle-scripts { background: var(--done-bg); color: var(--done); border-color: var(--done); }
+</style>
+<link rel="stylesheet" href="../../assets/theme.css">
+<script src="../../assets/theme.js"></script>
+</head>
+<body>
+<div class="container">
+
+  <nav class="page-nav">
+    <a href="../index.html">← ホーム</a>
+    <span class="center">だい9か · 2026年12月14日</span>
+    <span style="color:var(--rule)">—</span>
+  </nav>
+
+  <header class="masthead">
+    <div class="masthead-mark">九</div>
+    <div class="masthead-title">
+      <h1>だい9か しゅくだい</h1>
+      <div class="sub">2026年12月14日 · まるごと A2-2 · りかい・かつどう「お<ruby>正月<rt>しょうがつ</rt></ruby>は どう していましたか」</div>
+    </div>
+    <div class="masthead-meta">
+      りかい pp.86–90 · (かつどう pp.76–79)<br>
+      文法 sec9-1 · 9-2 · 9-3<br>
+      CHECK! 158–170 · たんご りかい L10
+    </div>
+  </header>
+
+  <section>
+    <div class="section-head">
+      <span class="section-num">INFO</span>
+      <h2><ruby>前回<rt>ぜんかい</rt></ruby> · <ruby>次回<rt>じかい</rt></ruby> · しゅくだい</h2>
+    </div>
+    <div class="info-grid">
+      <div class="info-card">
+        <div class="info-card-label"><ruby>前回<rt>ぜんかい</rt></ruby>のクラス</div>
+        <div class="info-card-body">
+          <strong>12<ruby>月<rt>がつ</rt></ruby>7<ruby>日<rt>か</rt></ruby>（<ruby>月曜日<rt>げつようび</rt></ruby>）</strong><br>
+          だい9か — 76–79ページ（かつどう）
+        </div>
+      </div>
+      <div class="info-card">
+        <div class="info-card-label"><ruby>次回<rt>じかい</rt></ruby>のクラス</div>
+        <div class="info-card-body">
+          <strong>12<ruby>月<rt>がつ</rt></ruby>14<ruby>日<rt>か</rt></ruby>（<ruby>月曜日<rt>げつようび</rt></ruby>）</strong><br>
+          だい9か — 86–90ページ（りかい）<br>
+          <span style="color:var(--accent)"><ruby>今年<rt>ことし</rt></ruby> <ruby>最後<rt>さいご</rt></ruby>の <ruby>授業<rt>じゅぎょう</rt></ruby>！ おかしや スナックを <ruby>持<rt>も</rt></ruby>って<ruby>来<rt>き</rt></ruby>て ください 🍪🍘🍫</span><span class="exercise-en"> — Last class of the year! Bring sweets, snacks and the like.</span>
+        </div>
+      </div>
+      <div class="info-card">
+        <div class="info-card-label">しゅくだい</div>
+        <div class="info-card-body">
+          <label class="checkbox-item">
+            <input type="checkbox" id="dec14_cb0" onchange="saveCheckbox('dec14_cb0',this.checked)">
+            <ruby>日記<rt>にっき</rt></ruby>か <ruby>話<rt>はなし</rt></ruby>を <ruby>日本語<rt>にほんご</rt></ruby>で <ruby>書<rt>か</rt></ruby>く（<ruby>先生<rt>せんせい</rt></ruby>に <ruby>出<rt>だ</rt></ruby>す）
+          </label>
+          <label class="checkbox-item">
+            <input type="checkbox" id="dec14_cb1" onchange="saveCheckbox('dec14_cb1',this.checked)">
+            かいわ L9 を <ruby>見<rt>み</rt></ruby>る
+          </label>
+          <label class="checkbox-item">
+            <input type="checkbox" id="dec14_cb2" onchange="saveCheckbox('dec14_cb2',this.checked)">
+            <ruby>文法<rt>ぶんぽう</rt></ruby> L9 を <ruby>見<rt>み</rt></ruby>る（sec9-1・9-2・9-3）
+          </label>
+          <label class="checkbox-item">
+            <input type="checkbox" id="dec14_cb3" onchange="saveCheckbox('dec14_cb3',this.checked)">
+            たんごクイズ L9（かつどう）
+          </label>
+          <label class="checkbox-item">
+            <input type="checkbox" id="dec14_cb4" onchange="saveCheckbox('dec14_cb4',this.checked)">
+            たんごリスト L10（りかい）
+          </label>
+          <label class="checkbox-item">
+            <input type="checkbox" id="dec14_cb5" onchange="saveCheckbox('dec14_cb5',this.checked)">
+            <ruby>生活<rt>せいかつ</rt></ruby>と<ruby>文化<rt>ぶんか</rt></ruby>スナップ「<ruby>門松<rt>かどまつ</rt></ruby>」を <ruby>読<rt>よ</rt></ruby>む
+          </label>
+          <label class="checkbox-item">
+            <input type="checkbox" id="dec14_cb6" onchange="saveCheckbox('dec14_cb6',this.checked)">
+            NHK やさしいことばニュースを <ruby>見<rt>み</rt></ruby>る
+          </label>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <nav class="section-nav">
+    <a href="#grammar">文法 L9</a>
+    <a href="#links">リンク</a>
+    <a href="#kaiwa">かいわ L9</a>
+    <a href="#tango">たんご りかい L10</a>
+    <a href="#snap">スナップ</a>
+    <a href="#rikai">りかい pp.86–90</a>
+    <a href="#katsudoo">かつどう pp.76–79</a>
+  </nav>
+
+  <section id="grammar">
+    <div class="section-head">
+      <span class="section-num">01</span>
+      <h2><ruby>文法<rt>ぶんぽう</rt></ruby> — だい9か</h2>
+    </div>
+    <p class="grammar-meta">From marugotoweb sec9-1 · 9-2 · 9-3 (CHECK! answers from the site).</p>
+    <div class="grammar-pattern">
+      <h3>1. V-て いました — how you spent a period of time</h3>
+      <div class="pattern-box">
+        <div class="pattern-formula"><ruby>休<rt>やす</rt></ruby>みは メキシコに <ruby>帰<rt>かえ</rt></ruby>っていました。</div>
+        <div class="pattern-gloss">I went home to Mexico for the holidays — what you were doing over a stretch of time in the past</div>
+      </div>
+      <ul class="formation-list">
+        <li><span class="jp">V-て ＋ いました</span> — 帰って いました · 行って いました · して いました</li>
+        <li><span class="jp">V-て ました</span> — spoken short form: かえってました · ごろごろしてました</li>
+      </ul>
+      <div class="examples-block">
+        <h4>Examples</h4>
+          <div class="example-item">
+            <span class="example-jp">お<ruby>正月<rt>しょうがつ</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みは、ホンコンに <ruby>旅行<rt>りょこう</rt></ruby>に <ruby>行<rt>い</rt></ruby>っていました。</span>
+            <div class="ai-audio"><audio class="example-audio" controls preload="none"><source src="../audio/tts/L9_bunpou/1-1.mp3" type="audio/mpeg"></audio><span class="ai-tag" title="Generated with Gemini TTS (Google AI Studio) — not from the textbook audio">AI音声 · not book audio</span></div>
+            <span class="example-en">I went on a trip to Hong Kong for the New Year holidays.</span>
+          </div>
+          <div class="example-item">
+            <span class="example-jp">A) <ruby>年末年始<rt>ねんまつねんし</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みは どう していましたか。<br>B) ゆうびんきょくで アルバイトを していました。</span>
+            <div class="ai-audio"><audio class="example-audio" controls preload="none"><source src="../audio/tts/L9_bunpou/1-2.mp3" type="audio/mpeg"></audio><span class="ai-tag" title="Generated with Gemini TTS (Google AI Studio) — not from the textbook audio">AI音声 · not book audio</span></div>
+            <span class="example-en">A) What did you do during the year-end and New Year holidays? B) I worked part-time at the post office.</span>
+          </div>
+          <div class="example-item">
+            <span class="example-jp"><ruby>冬休<rt>ふゆやす</rt></ruby>みは、うちで ごろごろ していました。</span>
+            <div class="ai-audio"><audio class="example-audio" controls preload="none"><source src="../audio/tts/L9_bunpou/1-3.mp3" type="audio/mpeg"></audio><span class="ai-tag" title="Generated with Gemini TTS (Google AI Studio) — not from the textbook audio">AI音声 · not book audio</span></div>
+            <span class="example-en">I spent the winter holidays lazing around at home.</span>
+          </div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">✓</div>
+        <div class="exercise-context">CHECK! きのうは ずっと <ruby>家<rt>いえ</rt></ruby>で ＿＿＿。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val"><ruby>休<rt>やす</rt></ruby>んでいました</span></div>
+        <div class="exercise-en"><span class="opts"><span class="opt-ok"><ruby>休<rt>やす</rt></ruby>んでいました</span> / <span class="opt-no"><ruby>休<rt>やす</rt></ruby>んでいます</span></span>I was resting at home all day yesterday. (past period → いました)</div>
+      </div>
+    </div>
+
+    <div class="grammar-pattern">
+      <h3>2. V-(られ)て／V-(られ)なくて、＿＿ — why you feel that way (potential ③)</h3>
+      <div class="pattern-box">
+        <div class="pattern-formula"><ruby>親<rt>おや</rt></ruby>に <ruby>会<rt>あ</rt></ruby>えて、よかったです。／<ruby>友<rt>とも</rt></ruby>だちに <ruby>会<rt>あ</rt></ruby>えなくて、ざんねんでした。</div>
+        <div class="pattern-gloss">It's good I was able to see my parents. / It's a pity I couldn't see my friend.</div>
+      </div>
+      <ul class="formation-list">
+        <li><span class="jp">potential て-form ＋ よかったです／うれしいです</span> — 会えて · 帰れて · できて · 見られて</li>
+        <li><span class="jp">potential ない → なくて ＋ ざんねんです</span> — 会えなくて · 買えなくて · さんかできなくて</li>
+        <li>Review: おしろの 中が 見られます · 日本語が 話せます (potential) · 道に まよって おくれます (て = reason, 初級1 L7)</li>
+      </ul>
+      <div class="examples-block">
+        <h4>Examples</h4>
+          <div class="example-item">
+            <span class="example-jp"><ruby>長<rt>なが</rt></ruby>い <ruby>休<rt>やす</rt></ruby>みは ゆっくり <ruby>好<rt>す</rt></ruby>きな ことが できて、うれしいです。</span>
+            <div class="ai-audio"><audio class="example-audio" controls preload="none"><source src="../audio/tts/L9_bunpou/2-1.mp3" type="audio/mpeg"></audio><span class="ai-tag" title="Generated with Gemini TTS (Google AI Studio) — not from the textbook audio">AI音声 · not book audio</span></div>
+            <span class="example-en">I'm glad I was able to do what I like at leisure during the long holiday.</span>
+          </div>
+          <div class="example-item">
+            <span class="example-jp"><ruby>冬休<rt>ふゆやす</rt></ruby>みは ひさしぶりに <ruby>国<rt>くに</rt></ruby>に <ruby>帰<rt>かえ</rt></ruby>れて、よかったです。</span>
+            <div class="ai-audio"><audio class="example-audio" controls preload="none"><source src="../audio/tts/L9_bunpou/2-2.mp3" type="audio/mpeg"></audio><span class="ai-tag" title="Generated with Gemini TTS (Google AI Studio) — not from the textbook audio">AI音声 · not book audio</span></div>
+            <span class="example-en">It was good to be able to go back to my country over the winter holidays for the first time in a while.</span>
+          </div>
+          <div class="example-item">
+            <span class="example-jp">クリスマスコンサートの チケットが うりきれで <ruby>買<rt>か</rt></ruby>えなくて、ざんねんです。</span>
+            <div class="ai-audio"><audio class="example-audio" controls preload="none"><source src="../audio/tts/L9_bunpou/2-3.mp3" type="audio/mpeg"></audio><span class="ai-tag" title="Generated with Gemini TTS (Google AI Studio) — not from the textbook audio">AI音声 · not book audio</span></div>
+            <span class="example-en">It's a pity — the Christmas concert tickets were sold out, so I couldn't buy one.</span>
+          </div>
+          <div class="example-item">
+            <span class="example-jp">かぜで パーティーに さんかできなくて、ざんねんでした。</span>
+            <div class="ai-audio"><audio class="example-audio" controls preload="none"><source src="../audio/tts/L9_bunpou/2-4.mp3" type="audio/mpeg"></audio><span class="ai-tag" title="Generated with Gemini TTS (Google AI Studio) — not from the textbook audio">AI音声 · not book audio</span></div>
+            <span class="example-en">It was a shame I couldn't go to the party because of a cold.</span>
+          </div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">✓</div>
+        <div class="exercise-context">CHECK! たくさんの <ruby>友<rt>とも</rt></ruby>だちに ＿＿＿ うれしかったです。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val"><ruby>会<rt>あ</rt></ruby>えて</span></div>
+        <div class="exercise-en"><span class="opts"><span class="opt-ok"><ruby>会<rt>あ</rt></ruby>えて</span> / <span class="opt-no"><ruby>会<rt>あ</rt></ruby>えなくて</span></span>I was happy to be able to see lots of friends.</div>
+      </div>
+    </div>
+
+    <div class="grammar-pattern">
+      <h3>3. N しか（V-ません）／ N だけ — only</h3>
+      <div class="pattern-box">
+        <div class="pattern-formula"><ruby>今年<rt>ことし</rt></ruby>は <ruby>休<rt>やす</rt></ruby>みが <ruby>3日<rt>みっか</rt></ruby>しか ありませんでした。／<ruby>私<rt>わたし</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みは <ruby>3日間<rt>みっかかん</rt></ruby>だけでした。</div>
+        <div class="pattern-gloss">This year I only had three days off. / My holiday was only three days.</div>
+      </div>
+      <ul class="formation-list">
+        <li><span class="jp">N しか ＋ negative verb</span> — stresses that it is <em>less</em> than hoped (always with 〜ません)</li>
+        <li><span class="jp">N だけ</span> — neutral "only / just"; works with positive verbs and です</li>
+      </ul>
+      <div class="examples-block">
+        <h4>Examples</h4>
+          <div class="example-item">
+            <span class="example-jp">クリスマスに プレゼントを 1つしか もらいませんでした。</span>
+            <div class="ai-audio"><audio class="example-audio" controls preload="none"><source src="../audio/tts/L9_bunpou/3-1.mp3" type="audio/mpeg"></audio><span class="ai-tag" title="Generated with Gemini TTS (Google AI Studio) — not from the textbook audio">AI音声 · not book audio</span></div>
+            <span class="example-en">I only received one present at Christmas.</span>
+          </div>
+          <div class="example-item">
+            <span class="example-jp"><ruby>去年<rt>きょねん</rt></ruby>、<ruby>私<rt>わたし</rt></ruby>は 1<ruby>日<rt>にち</rt></ruby>だけ <ruby>仕事<rt>しごと</rt></ruby>を <ruby>休<rt>やす</rt></ruby>みました。</span>
+            <div class="ai-audio"><audio class="example-audio" controls preload="none"><source src="../audio/tts/L9_bunpou/3-2.mp3" type="audio/mpeg"></audio><span class="ai-tag" title="Generated with Gemini TTS (Google AI Studio) — not from the textbook audio">AI音声 · not book audio</span></div>
+            <span class="example-en">Last year I took just one day off work.</span>
+          </div>
+          <div class="example-item">
+            <span class="example-jp">A) ひこうきの チケット、もう <ruby>買<rt>か</rt></ruby>いましたか。<br>B) いいえ、<ruby>高<rt>たか</rt></ruby>い チケットしか なかったので、<ruby>買<rt>か</rt></ruby>いませんでした。</span>
+            <div class="ai-audio"><audio class="example-audio" controls preload="none"><source src="../audio/tts/L9_bunpou/3-3.mp3" type="audio/mpeg"></audio><span class="ai-tag" title="Generated with Gemini TTS (Google AI Studio) — not from the textbook audio">AI音声 · not book audio</span></div>
+            <span class="example-en">A) Have you bought your plane ticket yet? B) No — there were only expensive tickets, so I didn't buy one.</span>
+          </div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">✓</div>
+        <div class="exercise-context">CHECK! <ruby>先週<rt>せんしゅう</rt></ruby>は <ruby>忙<rt>いそが</rt></ruby>しかったので、<ruby>日<rt>にち</rt></ruby>よう<ruby>日<rt>び</rt></ruby> ＿＿＿ <ruby>休<rt>やす</rt></ruby>みませんでした。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">しか</span></div>
+        <div class="exercise-en"><span class="opts"><span class="opt-ok">しか</span> / <span class="opt-no">だけ</span></span>I was busy last week, so I only had Sunday off. (negative verb → しか)</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="links">
+    <div class="section-head">
+      <span class="section-num">02</span>
+      <h2>リソースリンク</h2>
+    </div>
+    <div class="link-grid">
+      <div class="link-card">
+        <div class="link-card-label">かいわ L9</div>
+        <a href="https://a2-2.marugotoweb.jp/en/conversation/episode/9/" target="_blank">a2-2.marugotoweb.jp/en/conversation/episode/9/</a>
+        <div class="link-note">Episode 9「あけまして おめでとう」</div>
+      </div>
+      <div class="link-card">
+        <div class="link-card-label">文法 L9</div>
+        <a href="https://a2-2.marugotoweb.jp/en/grammar/detail/topic5-sec9-1/" target="_blank">a2-2.marugotoweb.jp/en/grammar/detail/topic5-sec9-1/</a>
+        <a href="https://a2-2.marugotoweb.jp/en/grammar/detail/topic5-sec9-2/" target="_blank">a2-2.marugotoweb.jp/en/grammar/detail/topic5-sec9-2/</a>
+        <a href="https://a2-2.marugotoweb.jp/en/grammar/detail/topic5-sec9-3/" target="_blank">a2-2.marugotoweb.jp/en/grammar/detail/topic5-sec9-3/</a>
+        <div class="link-note">V-て いました · V-(られ)て、よかったです · しか／だけ</div>
+      </div>
+      <div class="link-card">
+        <div class="link-card-label">たんごクイズ L9 (かつどう) · たんごリスト L10 (りかい)</div>
+        <a href="https://words.marugotoweb.jp/" target="_blank">words.marugotoweb.jp/</a>
+        <div class="link-note">No direct link in the email → 初級2 かつどう L9 Word Quiz · 初級2 りかい L10 Word List (the L10 list is also below)</div>
+      </div>
+      <div class="link-card">
+        <div class="link-card-label"><ruby>生活<rt>せいかつ</rt></ruby>と<ruby>文化<rt>ぶんか</rt></ruby>スナップ</div>
+        <a href="https://a2-2.marugotoweb.jp/ja/snap/posts/177.php" target="_blank">a2-2.marugotoweb.jp/ja/snap/posts/177.php</a>
+        <div class="link-note">「<ruby>門松<rt>かどまつ</rt></ruby>」— Topic 5 · text below</div>
+      </div>
+      <div class="link-card">
+        <div class="link-card-label">NHK NEWS WEB EASY</div>
+        <a href="https://news.web.nhk/news/easy/" target="_blank">news.web.nhk/news/easy/</a>
+        <div class="link-note">やさしいことばニュース</div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="kaiwa">
+    <div class="section-head">
+      <span class="section-num">03</span>
+      <h2>かいわ Episode 9「あけまして おめでとう」</h2>
+    </div>
+    <div class="rikai-section-label"><span>Can-do 25 · 26 · 27 · 28</span><span class="badge badge-new">L9</span></div>
+    <p class="grammar-meta">あきこ・ジェームズ (New Year preparations, then New Year greetings) · リサ・エドワード (after the holidays). 15 subtitle lines.</p>
+    <div class="dialogue-line">
+      <span class="speaker">1 · ジェームズ</span>
+      <div>
+        <span class="utterance"><ruby>正月<rt>しょうがつ</rt></ruby>の じゅんびは どうですか。</span>
+        <span class="dialogue-en">How are the New Year preparations?</span>
+      </div>
+    </div>
+    <div class="dialogue-line">
+      <span class="speaker">2 · あきこ</span>
+      <div>
+        <span class="utterance"><ruby>忙<rt>いそが</rt></ruby>しいですよ。<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>とか <ruby>料理<rt>りょうり</rt></ruby>とか じゅんびが たくさん ありますから。</span>
+        <span class="dialogue-en">Busy. There are a lot of things to prepare...shopping, cooking food.</span>
+      </div>
+    </div>
+    <div class="dialogue-line">
+      <span class="speaker">3 · ジェームズ</span>
+      <div>
+        <span class="utterance"><ruby>正月<rt>しょうがつ</rt></ruby>の <ruby>料理<rt>りょうり</rt></ruby>ですか。</span>
+        <span class="dialogue-en">New Year food?</span>
+      </div>
+    </div>
+    <div class="dialogue-line">
+      <span class="speaker">4 · あきこ</span>
+      <div>
+        <span class="utterance">はい。<ruby>正月<rt>しょうがつ</rt></ruby>は <ruby>料理<rt>りょうり</rt></ruby>を たくさん <ruby>作<rt>つく</rt></ruby>ります。</span>
+        <span class="dialogue-en">Yes. A lot of food is prepared for the New Year.</span>
+      </div>
+    </div>
+    <div class="dialogue-line">
+      <span class="speaker">5 · ジェームズ</span>
+      <div>
+        <span class="utterance">そうですか。</span>
+        <span class="dialogue-en">I see.</span>
+      </div>
+    </div>
+    <div class="dialogue-line">
+      <span class="speaker">6 · あきこ</span>
+      <div>
+        <span class="utterance">はい。</span>
+        <span class="dialogue-en">Here you go.</span>
+      </div>
+    </div>
+    <div class="dialogue-line">
+      <span class="speaker">7 · ジェームズ</span>
+      <div>
+        <span class="utterance">ありがとうございます。</span>
+        <span class="dialogue-en">Thank you.</span>
+      </div>
+    </div>
+    <div class="dialogue-line">
+      <span class="speaker">8 · ジェームズ</span>
+      <div>
+        <span class="utterance">あけまして おめでとうございます。 <ruby>今年<rt>ことし</rt></ruby>も どうぞ よろしく お<ruby>願<rt>ねが</rt></ruby>いします。</span>
+        <span class="dialogue-en">Happy New Year! I look forward to working with you again this year.</span>
+      </div>
+    </div>
+    <div class="dialogue-line">
+      <span class="speaker">9 · リサ</span>
+      <div>
+        <span class="utterance">あけまして おめでとうございます。</span>
+        <span class="dialogue-en">Happy New Year!</span>
+      </div>
+    </div>
+    <div class="dialogue-line">
+      <span class="speaker">10 · エドワード</span>
+      <div>
+        <span class="utterance">あけまして おめでとうございます。</span>
+        <span class="dialogue-en">Happy New Year!</span>
+      </div>
+    </div>
+    <div class="dialogue-line">
+      <span class="speaker">11 · リサ</span>
+      <div>
+        <span class="utterance">お<ruby>正月<rt>しょうがつ</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みは どう してましたか。</span>
+        <span class="dialogue-en">What did you do during the New Year holidays?</span>
+      </div>
+    </div>
+    <div class="dialogue-line">
+      <span class="speaker">12 · エドワード</span>
+      <div>
+        <span class="utterance">ずっと オーストラリアに <ruby>帰<rt>かえ</rt></ruby>ってました。</span>
+        <span class="dialogue-en">I was home in Australia the whole time.</span>
+      </div>
+    </div>
+    <div class="dialogue-line">
+      <span class="speaker">13 · リサ</span>
+      <div>
+        <span class="utterance">ああ、そうですか。どうでしたか。</span>
+        <span class="dialogue-en">Is that so? How was it?</span>
+      </div>
+    </div>
+    <div class="dialogue-line">
+      <span class="speaker">14 · エドワード</span>
+      <div>
+        <span class="utterance"><ruby>親<rt>おや</rt></ruby>に <ruby>会<rt>あ</rt></ruby>えて、よかったです。</span>
+        <span class="dialogue-en">It was good to see my parents.</span>
+      </div>
+    </div>
+    <div class="dialogue-line">
+      <span class="speaker">15 · リサ</span>
+      <div>
+        <span class="utterance">そうですか。それは よかったですね。</span>
+        <span class="dialogue-en">I see. That's good.</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="tango">
+    <div class="section-head">
+      <span class="section-num">04</span>
+      <h2>たんごリスト — だい10か りかい (55<ruby>語<rt>ご</rt></ruby>)</h2>
+    </div>
+    <p class="grammar-meta">Word Liste りかい L10 from the email: every word that first appears in だい10か of りかい (り = りかい · か = also in かつどう · ス = only in the audio script). The words are now in the Anki deck だい10か.<span class="exercise-en"> — Source: official Marugoto vocabulary index (order of appearance); 入門/初級1 words left out.</span></p>
+    <div class="grammar-table-wrap">
+      <table class="grammar-table vocab-table">
+        <thead><tr><th>ことば</th><th>romaji</th><th class="kanji-en-col">Meaning</th><th>book</th></tr></thead>
+        <tbody>
+            <tr><td class="jp">いのります</td><td class="romaji">inorimasu</td><td class="en kanji-en-col">to pray</td><td class="book"><span title="かつどう">か</span>・<span title="りかい">り</span></td></tr>
+            <tr><td class="jp"><ruby>（祝います）<rt>いわいます</rt></ruby></td><td class="romaji">iwaimasu</td><td class="en kanji-en-col">to celebrate</td><td class="book"><span title="かつどう">か</span>・<span title="りかい">り</span></td></tr>
+            <tr><td class="jp"><ruby>受<rt>う</rt></ruby>けます</td><td class="romaji">ukemasu (shikeno)</td><td class="en kanji-en-col">to take an examination</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp">うまくいきます</td><td class="romaji">umakuikimasu</td><td class="en kanji-en-col">to go well</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp">えま</td><td class="romaji">ema</td><td class="en kanji-en-col">ema (pictorial votive offering)</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp"><ruby>お祝<rt>おいわ</rt></ruby>い</td><td class="romaji">oiwai (iwai)</td><td class="en kanji-en-col">celebration/gift</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp">おこります</td><td class="romaji">okorimasu</td><td class="en kanji-en-col">to happen</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp"><ruby>お知<rt>おし</rt></ruby>らせ</td><td class="romaji">oshirase (shirase)</td><td class="en kanji-en-col">information/notice</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp">おちます(しけんに)</td><td class="romaji">ochimasu (shikenni)</td><td class="en kanji-en-col">to fail an examination</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp"><ruby>～回目<rt>かいめ</rt></ruby></td><td class="romaji">kaime</td><td class="en kanji-en-col">the ～th time</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp">かざり</td><td class="romaji">kazari</td><td class="en kanji-en-col">decoration</td><td class="book"><span title="かつどう">か</span>・<span title="りかい">り</span></td></tr>
+            <tr><td class="jp">かのじょ</td><td class="romaji">kanojo</td><td class="en kanji-en-col">she/girlfriend</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp"><ruby>紙<rt>かみ</rt></ruby></td><td class="romaji">kami</td><td class="en kanji-en-col">paper</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp">かみさま</td><td class="romaji">kamisama</td><td class="en kanji-en-col">God</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp"><ruby>川上<rt>かわかみ</rt></ruby></td><td class="romaji">kawakami</td><td class="en kanji-en-col">Kawakami/Mr.Kawakami</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp">きゅうりょう</td><td class="romaji">kyuuryoo</td><td class="en kanji-en-col">salary</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp">けが</td><td class="romaji">kega</td><td class="en kanji-en-col">injury</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp"><ruby>結婚<rt>けっこん</rt></ruby></td><td class="romaji">kekkon (shimasu)</td><td class="en kanji-en-col">to be married</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp"><ruby>結婚式<rt>けっこんしき</rt></ruby></td><td class="romaji">kekkonshiki</td><td class="en kanji-en-col">wedding ceremony</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp">こまります</td><td class="romaji">komarimasu</td><td class="en kanji-en-col">to be troubled</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp"><ruby>合格<rt>ごうかく</rt></ruby></td><td class="romaji">gookaku (shimasu)</td><td class="en kanji-en-col">to pass (the exam)</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp"><ruby>さいたま市<rt>さいたまし</rt></ruby></td><td class="romaji">saitamashi</td><td class="en kanji-en-col">Saitama City</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp"><ruby>幸<rt>しあわ</rt></ruby>せ</td><td class="romaji">shiawase</td><td class="en kanji-en-col">happiness</td><td class="book"><span title="かつどう">か</span>・<span title="りかい">り</span></td></tr>
+            <tr><td class="jp"><ruby>幸<rt>しあわ</rt></ruby>せ</td><td class="romaji">shiawase (na)</td><td class="en kanji-en-col">happy</td><td class="book"><span title="かつどう">か</span>・<span title="りかい">り</span></td></tr>
+            <tr><td class="jp"><ruby>～式<rt>しき</rt></ruby></td><td class="romaji">shiki</td><td class="en kanji-en-col">～ ceremony</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp"><ruby>七五三<rt>しちごさん</rt></ruby></td><td class="romaji">shichigosan</td><td class="en kanji-en-col">Shichi-Go-San (day celebrating the rite of passage for children of ages 3, 5 and 7).</td><td class="book"><span title="かつどう">か</span>・<span title="りかい">り</span></td></tr>
+            <tr><td class="jp"><ruby>下山<rt>しもやま</rt></ruby></td><td class="romaji">shimoyama</td><td class="en kanji-en-col">Shimoyama/Ms.Shimoyama</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp"><ruby>女子<rt>じょし</rt></ruby></td><td class="romaji">joshi</td><td class="en kanji-en-col">girl</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp">すてき(な)</td><td class="romaji">suteki (na)</td><td class="en kanji-en-col">lovely</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp"><ruby>成人<rt>せいじん</rt></ruby></td><td class="romaji">seijin</td><td class="en kanji-en-col">adult/grown-up/mature</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp"><ruby>成人式<rt>せいじんしき</rt></ruby></td><td class="romaji">seijinshiki</td><td class="en kanji-en-col">Coming of Age Ceremony</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp"><ruby>成人の日<rt>せいじんのひ</rt></ruby></td><td class="romaji">seijinnohi</td><td class="en kanji-en-col">Coming of Age Day</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp"><ruby>成長<rt>せいちょう</rt></ruby></td><td class="romaji">seichoo</td><td class="en kanji-en-col">growth</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp">ぜったい</td><td class="romaji">zettai</td><td class="en kanji-en-col">without fail/definitely/absolutely</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp">たなばた</td><td class="romaji">tanabata</td><td class="en kanji-en-col">Tanabata (Star Festival)</td><td class="book"><span title="かつどう">か</span>・<span title="りかい">り</span></td></tr>
+            <tr><td class="jp">ため</td><td class="romaji">tame</td><td class="en kanji-en-col">for/for the sake of</td><td class="book"><span title="かつどう">か</span>・<span title="りかい">り</span></td></tr>
+            <tr><td class="jp">たんざく</td><td class="romaji">tanzaku</td><td class="en kanji-en-col">tanzaku (small strip of paper used to write wishes on Tanabata, the star festival)</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp"><ruby>大学生<rt>だいがくせい</rt></ruby></td><td class="romaji">daigakusei</td><td class="en kanji-en-col">university student/college student</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp">だから</td><td class="romaji">dakara</td><td class="en kanji-en-col">so/that's why</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp"><ruby>出<rt>だ</rt></ruby>します</td><td class="romaji">dashimasu</td><td class="en kanji-en-col">to give (notice of)</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp"><ruby>出会<rt>であ</rt></ruby>います</td><td class="romaji">deaimasu</td><td class="en kanji-en-col">to meet/happen to meet</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp"><ruby>中田<rt>なかた</rt></ruby></td><td class="romaji">nakata (nakada)</td><td class="en kanji-en-col">Nakada/Ms.Nakada</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp"><ruby>長生<rt>ながい</rt></ruby>き</td><td class="romaji">nagaiki (shimasu)</td><td class="en kanji-en-col">to live long</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp"><ruby>日本中<rt>にほんじゅう</rt></ruby></td><td class="romaji">nihonjuu</td><td class="en kanji-en-col">all over Japan</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp"><ruby>入学<rt>にゅうがく</rt></ruby></td><td class="romaji">nyuugaku (shimasu)</td><td class="en kanji-en-col">to enter a school</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp"><ruby>入学試験<rt>にゅうがくしけん</rt></ruby></td><td class="romaji">nyuugakushiken</td><td class="en kanji-en-col">entrance exam</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp"><ruby>願い事<rt>ねがいごと</rt></ruby></td><td class="romaji">negaigoto</td><td class="en kanji-en-col">wish</td><td class="book"><span title="かつどう">か</span>・<span title="りかい">り</span></td></tr>
+            <tr><td class="jp"><ruby>願<rt>ねが</rt></ruby>います</td><td class="romaji">negaimasu</td><td class="en kanji-en-col">to wish</td><td class="book"><span title="かつどう">か</span>・<span title="りかい">り</span></td></tr>
+            <tr><td class="jp">ばん</td><td class="romaji">ban</td><td class="en kanji-en-col">night</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp">ひっし(な)</td><td class="romaji">hisshi (na)</td><td class="en kanji-en-col">desperate</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp">ひみつ</td><td class="romaji">himitsu</td><td class="en kanji-en-col">secret</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp">ふるさと</td><td class="romaji">furusato</td><td class="en kanji-en-col">homecountry/hometown</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp">プロポーズ(します)</td><td class="romaji">puropoozu (shimasu)</td><td class="en kanji-en-col">to propose (for marriage)</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp">ほとけさま</td><td class="romaji">hotokesama</td><td class="en kanji-en-col">Buddha</td><td class="book"><span title="りかい">り</span></td></tr>
+            <tr><td class="jp">ゆめ</td><td class="romaji">yume</td><td class="en kanji-en-col">dream</td><td class="book"><span title="りかい">り</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="snap">
+    <div class="section-head">
+      <span class="section-num">05</span>
+      <h2><ruby>生活<rt>せいかつ</rt></ruby>と<ruby>文化<rt>ぶんか</rt></ruby>スナップ —「<ruby>門松<rt>かどまつ</rt></ruby>」</h2>
+    </div>
+    <p class="grammar-meta"><ruby>私<rt>わたし</rt></ruby>の <ruby>会社<rt>かいしゃ</rt></ruby>では <ruby>門松<rt>かどまつ</rt></ruby>を レンタルしています。<span class="exercise-en"> — My company rents its kadomatsu (New Year pine-and-bamboo decorations).</span></p>
+    <p class="grammar-meta">11<ruby>月<rt>がつ</rt></ruby>の はじめごろ <ruby>花屋<rt>はなや</rt></ruby>に <ruby>注文<rt>ちゅうもん</rt></ruby>します。<span class="exercise-en"> — We order them from a florist around the start of November.</span></p>
+    <p class="grammar-meta">お<ruby>店<rt>みせ</rt></ruby>の <ruby>人<rt>ひと</rt></ruby>が 12<ruby>月<rt>がつ</rt></ruby>26<ruby>日<rt>にち</rt></ruby>から 28<ruby>日<rt>にち</rt></ruby>ごろに もってきて、1<ruby>月<rt>がつ</rt></ruby>10<ruby>日<rt>とおか</rt></ruby>ごろ <ruby>取<rt>と</rt></ruby>りに <ruby>来<rt>き</rt></ruby>ます。<span class="exercise-en"> — The shop staff bring them around 26–28 December and come to collect them around 10 January.</span></p>
+    <p class="grammar-meta"><ruby>値段<rt>ねだん</rt></ruby>は だいたい ふたつで 3<ruby>万円<rt>まんえん</rt></ruby>から 5<ruby>万円<rt>まんえん</rt></ruby>くらいです。<span class="exercise-en"> — The price is roughly 30,000–50,000 yen for a pair.</span></p>
+    <p class="grammar-meta"><ruby>門松<rt>かどまつ</rt></ruby>は、<ruby>松<rt>まつ</rt></ruby>や <ruby>竹<rt>たけ</rt></ruby>など おめでたい <ruby>木<rt>き</rt></ruby>で <ruby>作<rt>つく</rt></ruby>ります。<span class="exercise-en"> — Kadomatsu are made from auspicious plants such as pine and bamboo.</span></p>
+    <p class="grammar-meta"><ruby>竹<rt>たけ</rt></ruby>は まっすぐに <ruby>早<rt>はや</rt></ruby>く <ruby>成長<rt>せいちょう</rt></ruby>するので おめでたいと <ruby>考<rt>かんが</rt></ruby>えられています。<span class="exercise-en"> — Bamboo grows straight and fast, so it is considered auspicious.</span></p>
+    <p class="grammar-meta">また、<ruby>竹<rt>たけ</rt></ruby>を <ruby>切<rt>き</rt></ruby>った <ruby>形<rt>かたち</rt></ruby>を <ruby>見<rt>み</rt></ruby>ると、<ruby>人<rt>ひと</rt></ruby>が <ruby>笑<rt>わら</rt></ruby>っている <ruby>顔<rt>かお</rt></ruby>のように <ruby>見<rt>み</rt></ruby>えるので <ruby>縁起<rt>えんぎ</rt></ruby>が いいそうです。<span class="exercise-en"> — Also, the cut ends of the bamboo look like a laughing face, so they are said to bring good luck.</span></p>
+  </section>
+
+  <section id="rikai">
+    <div class="section-head">
+      <span class="section-num">06</span>
+      <h2>りかい pp.86–90 — だい9か「お<ruby>正月<rt>しょうがつ</rt></ruby>は どう していましたか」</h2>
+    </div>
+    <div class="callout" style="margin-bottom:32px;">
+      <strong>トピック5:</strong> とくべつな <ruby>日<rt>ひ</rt></ruby><span class="exercise-en"> — Special Days</span><br>
+      <strong>だい9か:</strong> お<ruby>正月<rt>しょうがつ</rt></ruby>は どう していましたか<span class="exercise-en"> — What did you do over New Year?</span><br>
+      <strong>こたえ:</strong> こたえとスクリプト p.184<span class="exercise-en"> — every answer below is copied from the answer key</span>
+    </div>
+
+    <div class="rikai-page">
+      <h3><ruby>勉強<rt>べんきょう</rt></ruby>する <ruby>前<rt>まえ</rt></ruby>に (p.86)</h3>
+      <p class="grammar-meta">● あなたの <ruby>国<rt>くに</rt></ruby>で <ruby>一番<rt>いちばん</rt></ruby> とくべつな <ruby>日<rt>ひ</rt></ruby>は いつですか。<span class="exercise-en"> — What is the most special day of the year in your country?</span></p>
+      <p class="grammar-meta">● その とき どんな ことを しますか。どんな じゅんびを しますか。<span class="exercise-en"> — What do people do on that special day? What do they do to prepare for it?</span></p>
+    </div>
+
+    <div class="rikai-page">
+      <h3>1-1 — ただしい ことばを えらびましょう。 (p.86 · CHECK! 158)</h3>
+      <div class="audio-block">
+        <div class="audio-block-label">▶ CHECK! 158</div>
+        <div class="audio-row"><span class="audio-row-label">exercise</span><audio controls preload="none"><source src="../audio/rikai/158_9_1_1.mp3" type="audio/mpeg"></audio></div>
+        <div class="track-script track-note">Title announcement only (lesson / section heading) — no script in the book.</div>
+        <div class="audio-row"><span class="audio-row-label">こたえ</span><audio controls preload="none"><source src="../audio/rikai/track_158_answers.mp3" type="audio/mpeg"></audio></div>
+        <div class="track-script track-note">Script = sentences ❶–❺ below with the answers filled in (こたえとスクリプト p.184: 「86ページと おなじ」).</div>
+      </div>
+      <div class="callout" style="margin-bottom:16px;">
+        <strong>a</strong> たいくつ<span class="exercise-en"> — bored / tedious</span><br>
+        <strong>b</strong> とくべつ<span class="exercise-en"> — special</span><br>
+        <strong>c</strong> らく<span class="exercise-en"> — easy, relaxed</span><br>
+        <strong>d</strong> たのしい<span class="exercise-en"> — fun</span><br>
+        <strong>e</strong> つまらない<span class="exercise-en"> — dull, boring</span>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❶</div>
+        <div class="exercise-context"><ruby>日本<rt>にほん</rt></ruby>では しょうがつの <ruby>休<rt>やす</rt></ruby>みが <ruby>一番<rt>いちばん</rt></ruby>（　）です。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">b とくべつ</span></div>
+        <div class="exercise-en"><span class="opts"><span class="opt-no">a たいくつ — bored / tedious</span><span class="opt-ok">b とくべつ — special ✓</span><span class="opt-no">c らく — easy, relaxed</span><span class="opt-no">d たのしい — fun</span><span class="opt-no">e つまらない — dull, boring</span></span>In Japan the New Year holiday is the most special one. (example)</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❷</div>
+        <div class="exercise-context">しょうがつの <ruby>前<rt>まえ</rt></ruby>に、おっとと <ruby>子<rt>こ</rt></ruby>どもが そうじを しました。<ruby>私<rt>わたし</rt></ruby>は（　）でした。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">c らく</span></div>
+        <div class="exercise-en"><span class="opts"><span class="opt-no">a たいくつ — bored / tedious</span><span class="opt-no">b とくべつ — special</span><span class="opt-ok">c らく — easy, relaxed ✓</span><span class="opt-no">d たのしい — fun</span><span class="opt-no">e つまらない — dull, boring</span></span>Before New Year my husband and the children did the cleaning. It was easy for me.</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❸</div>
+        <div class="exercise-context"><ruby>毎年<rt>まいとし</rt></ruby> <ruby>同<rt>おな</rt></ruby>じ <ruby>料理<rt>りょうり</rt></ruby>を <ruby>作<rt>つく</rt></ruby>るのは（　）ので、<ruby>今年<rt>ことし</rt></ruby>は <ruby>新<rt>あたら</rt></ruby>しい <ruby>料理<rt>りょうり</rt></ruby>を <ruby>作<rt>つく</rt></ruby>ります。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">e つまらない</span></div>
+        <div class="exercise-en"><span class="opts"><span class="opt-no">a たいくつ — bored / tedious</span><span class="opt-no">b とくべつ — special</span><span class="opt-no">c らく — easy, relaxed</span><span class="opt-no">d たのしい — fun</span><span class="opt-ok">e つまらない — dull, boring ✓</span></span>Making the same dishes every year is dull, so this year I'll make new dishes.</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❹</div>
+        <div class="exercise-context">おしょうがつに <ruby>友<rt>とも</rt></ruby>だちと <ruby>出<rt>で</rt></ruby>かけるのは（　）です。<ruby>来年<rt>らいねん</rt></ruby>も いっしょに <ruby>出<rt>で</rt></ruby>かけたいです。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">d たのしい</span></div>
+        <div class="exercise-en"><span class="opts"><span class="opt-no">a たいくつ — bored / tedious</span><span class="opt-no">b とくべつ — special</span><span class="opt-no">c らく — easy, relaxed</span><span class="opt-ok">d たのしい — fun ✓</span><span class="opt-no">e つまらない — dull, boring</span></span>Going out with friends at New Year is fun. I want to go out together next year too.</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❺</div>
+        <div class="exercise-context">おしょうがつの <ruby>休<rt>やす</rt></ruby>みは ひまで、（　）でした。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">a たいくつ</span></div>
+        <div class="exercise-en"><span class="opts"><span class="opt-ok">a たいくつ — bored / tedious ✓</span><span class="opt-no">b とくべつ — special</span><span class="opt-no">c らく — easy, relaxed</span><span class="opt-no">d たのしい — fun</span><span class="opt-no">e つまらない — dull, boring</span></span>I had nothing to do over the New Year holiday, so I was bored.</div>
+      </div>
+    </div>
+
+    <div class="rikai-page">
+      <h3>1-2 — ただしい ことばを えらびましょう。 (pp.86–87 · CHECK! 159)</h3>
+      <div class="audio-block">
+        <div class="audio-block-label">▶ CHECK! 159</div>
+        <div class="audio-row"><span class="audio-row-label">exercise</span><audio controls preload="none"><source src="../audio/rikai/159_9_1_2.mp3" type="audio/mpeg"></audio></div>
+        <div class="track-script track-note">Title announcement only (lesson / section heading) — no script in the book.</div>
+        <div class="audio-row"><span class="audio-row-label">こたえ</span><audio controls preload="none"><source src="../audio/rikai/track_159_answers.mp3" type="audio/mpeg"></audio></div>
+        <div class="track-script track-note">Script = sentences ❶–❺ below with the answers filled in (こたえとスクリプト p.184: 「86-87ページと おなじ」).</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❶</div>
+        <div class="exercise-context">クリスマスに もらった プレゼントを みんなに（a みます　b みえます　c みせます）。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">c みせます</span></div>
+        <div class="exercise-en"><span class="opts"><span class="opt-no">a みます — look at</span><span class="opt-no">b みえます — be visible</span><span class="opt-ok">c みせます — show ✓</span></span>I show everyone the presents I got for Christmas. (example)</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❷</div>
+        <div class="exercise-context"><ruby>友<rt>とも</rt></ruby>だちに <ruby>東京<rt>とうきょう</rt></ruby>を（a あそびます　b あんないします　c ごろごろします）。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">b あんないします</span></div>
+        <div class="exercise-en"><span class="opts"><span class="opt-no">a あそびます — play</span><span class="opt-ok">b あんないします — show around ✓</span><span class="opt-no">c ごろごろします — laze about</span></span>I show my friend around Tokyo.</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❸</div>
+        <div class="exercise-context"><ruby>弟<rt>おとうと</rt></ruby>と いっしょに <ruby>父<rt>ちち</rt></ruby>の <ruby>仕事<rt>しごと</rt></ruby>を（a できます　b てつだいます　c はたらきます）。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">b てつだいます</span></div>
+        <div class="exercise-en"><span class="opts"><span class="opt-no">a できます — can do</span><span class="opt-ok">b てつだいます — help with ✓</span><span class="opt-no">c はたらきます — work</span></span>Together with my younger brother I help with my father's work.</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❹</div>
+        <div class="exercise-context">しょうがつは <ruby>家<rt>いえ</rt></ruby>で <ruby>家族<rt>かぞく</rt></ruby>と いっしょに（a あいます　b みます　c すごします）。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">c すごします</span></div>
+        <div class="exercise-en"><span class="opts"><span class="opt-no">a あいます — meet</span><span class="opt-no">b みます — see</span><span class="opt-ok">c すごします — spend (time) ✓</span></span>At New Year I spend time at home with my family.</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❺</div>
+        <div class="exercise-context"><ruby>休<rt>やす</rt></ruby>みに <ruby>北海道<rt>ほっかいどう</rt></ruby>に <ruby>行<rt>い</rt></ruby>きます。1<ruby>月<rt>がつ</rt></ruby>3<ruby>日<rt>か</rt></ruby>に <ruby>東京<rt>とうきょう</rt></ruby>に（a まちます　b もどります　c もらいます）。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">b もどります</span></div>
+        <div class="exercise-en"><span class="opts"><span class="opt-no">a まちます — wait</span><span class="opt-ok">b もどります — come back ✓</span><span class="opt-no">c もらいます — receive</span></span>I'm going to Hokkaido over the holiday. I'll come back to Tokyo on 3 January.</div>
+      </div>
+    </div>
+
+    <div class="rikai-page">
+      <h3>1-3 — <ruby>聞<rt>き</rt></ruby>いて <ruby>書<rt>か</rt></ruby>きましょう。 (p.87 · 160)</h3>
+      <div class="audio-block">
+        <div class="audio-block-label">▶ 160</div>
+        <div class="audio-row"><span class="audio-row-label">exercise</span><audio controls preload="none"><source src="../audio/rikai/160_9_1_3.mp3" type="audio/mpeg"></audio></div>
+        <div class="track-script track-note">Title announcement only (lesson / section heading) — no script in the book.</div>
+        <div class="audio-row"><span class="audio-row-label">❶–❸</span><audio controls preload="none"><source src="../audio/rikai/track_160_kiite_kaki.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="script" title="Show / hide this script">スクリプト</button><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="track-script"><div class="track-src">スクリプト · p.184 「こたえと おなじ」 · each line is said twice</div>
+          <div class="rikai-line"><div class="rikai-speaker"></div><span class="rikai-jp">1　あけまして おめでとう ございます。</span><span class="rikai-en">Happy New Year!</span></div>
+          <div class="rikai-line"><div class="rikai-speaker"></div><span class="rikai-jp">2　ことしも よろしく おねがいします。</span><span class="rikai-en">I look forward to your kind support again this year.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker"></div><span class="rikai-jp">3　よい としを おむかえ ください。</span><span class="rikai-en">Have a good New Year! (said before the new year)</span></div>
+        </div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❶</div>
+        <div class="exercise-context">＿＿＿＿＿＿（ございます）</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">あけまして おめでとう（ございます）</span></div>
+        <div class="exercise-en">Happy New Year! (said from 1 January)</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❷</div>
+        <div class="exercise-context">＿＿＿＿＿＿（おねがいします）</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">ことしも よろしく（おねがいします）</span></div>
+        <div class="exercise-en">Please treat me kindly again this year.</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❸</div>
+        <div class="exercise-context">＿＿＿＿＿＿（おむかえください）</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">よい としを（おむかえください）</span></div>
+        <div class="exercise-en">Have a happy New Year! (said at the end of the year)</div>
+      </div>
+    </div>
+
+    <div class="rikai-page">
+      <h3>1-4 — <ruby>漢字<rt>かんじ</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みましょう。 (p.87 · CHECK! 161)</h3>
+      <div class="audio-block">
+        <div class="audio-block-label">▶ CHECK! 161</div>
+        <div class="audio-row"><span class="audio-row-label">exercise</span><audio controls preload="none"><source src="../audio/rikai/161_9_1_4.mp3" type="audio/mpeg"></audio></div>
+        <div class="track-script track-note">Title announcement only (lesson / section heading) — no script in the book.</div>
+        <div class="audio-row"><span class="audio-row-label">漢字</span><audio controls preload="none"><source src="../audio/rikai/track_161_kanji.mp3" type="audio/mpeg"></audio></div>
+        <div class="track-script track-note">Script = the 8 kanji words and sentences ❶–❸ below, read aloud (こたえとスクリプト p.184: 「87ページと おなじ」).</div>
+      </div>
+      <div class="grammar-table-wrap">
+        <table class="grammar-table">
+          <thead><tr><th><ruby>漢字<rt>かんじ</rt></ruby></th><th><ruby>読<rt>よ</rt></ruby>み</th><th class="kanji-en-col">Meaning</th></tr></thead>
+          <tbody>
+            <tr><td class="pattern-col">正月</td><td>しょうがつ</td><td class="kanji-en-col">New Year</td></tr>
+            <tr><td class="pattern-col">年末</td><td>ねんまつ</td><td class="kanji-en-col">end of the year</td></tr>
+            <tr><td class="pattern-col">年始</td><td>ねんし</td><td class="kanji-en-col">start of the year</td></tr>
+            <tr><td class="pattern-col">親</td><td>おや</td><td class="kanji-en-col">parent(s)</td></tr>
+            <tr><td class="pattern-col">忙しい</td><td>いそがしい</td><td class="kanji-en-col">busy</td></tr>
+            <tr><td class="pattern-col">特別</td><td>とくべつ</td><td class="kanji-en-col">special</td></tr>
+            <tr><td class="pattern-col">帰国</td><td>きこく</td><td class="kanji-en-col">returning to one's home country</td></tr>
+            <tr><td class="pattern-col">喜びます</td><td>よろこびます</td><td class="kanji-en-col">be glad, be pleased</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❶</div>
+        <div class="exercise-context"><u>年末年始</u>の ひこうきの チケットは うりきれです。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">ねんまつねんし</span></div>
+        <div class="exercise-en">Plane tickets for the year-end / New Year period are sold out.</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❷</div>
+        <div class="exercise-context"><u>正月</u>は ひさしぶりに <u>帰国</u>します。<u>親</u>が <u>喜ぶ</u>と <ruby>思<rt>おも</rt></ruby>います。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">しょうがつ · きこく · おや · よろこぶ</span></div>
+        <div class="exercise-en">At New Year I'm going home to my country for the first time in a long while. I think my parents will be happy.</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❸</div>
+        <div class="exercise-context">お<u>正月</u>は <u>特別な</u> <ruby>休<rt>やす</rt></ruby>みです。<ruby>毎年<rt>まいとし</rt></ruby>、じゅんびが <u>忙しくて</u> たいへんです。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">（お）しょうがつ · とくべつな · いそがしくて</span></div>
+        <div class="exercise-en">New Year is a special holiday. Every year the preparations keep us busy and it's hard work.</div>
+      </div>
+    </div>
+
+    <div class="rikai-page">
+      <h3>2-1 — <ruby>聞<rt>き</rt></ruby>きましょう。 (p.88 · 162)</h3>
+      <div class="audio-block">
+        <div class="audio-block-label">▶ 162</div>
+        <div class="audio-row"><span class="audio-row-label">exercise</span><audio controls preload="none"><source src="../audio/rikai/162_9_2_1.mp3" type="audio/mpeg"></audio></div>
+        <div class="track-script track-note">Title announcement only (lesson / section heading) — no script in the book.</div>
+        <div class="audio-row"><span class="audio-row-label">かいわ</span><audio controls preload="none"><source src="../audio/rikai/162_9_2_1_kaiwa.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="track-script page-text"><div class="track-src">スクリプト · p.88 · printed on the textbook page (also used for 2-4 れんしゅう)</div>
+          <div class="rikai-line"><div class="rikai-speaker">アニス</div><span class="rikai-jp">ホセさん、<ruby>年末年始<rt>ねんまつねんし</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みは どう していましたか。</span><span class="rikai-en">José, what did you do over the year-end and New Year holidays?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">ホセ</div><span class="rikai-jp"><ruby>家族<rt>かぞく</rt></ruby>と いっしょに ずっと メキシコに <ruby>帰<rt>かえ</rt></ruby>っていました。きのう、<ruby>日本<rt>にほん</rt></ruby>に もどりました。</span><span class="rikai-en">I was back in Mexico with my family the whole time. I came back to Japan yesterday.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">アニス</div><span class="rikai-jp">そうですか。メキシコは どうでしたか。</span><span class="rikai-en">Oh really? How was Mexico?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">ホセ</div><span class="rikai-jp">ひさしぶりに <ruby>親<rt>おや</rt></ruby>や しんせきに <ruby>会<rt>あ</rt></ruby>えて、よかったです。アニスさんも <ruby>帰国<rt>きこく</rt></ruby>していましたか。</span><span class="rikai-en">It was great to see my parents and relatives after so long. Did you go home too, Anis?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">アニス</div><span class="rikai-jp">いいえ。いい アルバイトが あったので、<ruby>東京<rt>とうきょう</rt></ruby>で <ruby>働<rt>はたら</rt></ruby>いていました。<ruby>忙<rt>いそが</rt></ruby>しかったです。</span><span class="rikai-en">No. I had a good part-time job, so I was working in Tokyo. It was busy.</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="rikai-page">
+      <h3>2-2 — V-て いました · ことばを えらんで、ただしい かたちを <ruby>書<rt>か</rt></ruby>きましょう。 (p.88 · CHECK! 163)</h3>
+      <div class="callout" style="margin-bottom:16px;">
+        <strong>V-て いました</strong> — <ruby>休<rt>やす</rt></ruby>みは メキシコに <ruby>帰<rt>かえ</rt></ruby>っていました。<span class="exercise-en"> — Continuing action / result of an action in the past: I was back in Mexico over the holidays.</span><br>
+        <strong>Q</strong> — <ruby>年末年始<rt>ねんまつねんし</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みは どう していましたか。<span class="exercise-en"> — What did you do over the year-end / New Year holidays?</span>
+      </div>
+      <div class="audio-block">
+        <div class="audio-block-label">▶ CHECK! 163</div>
+        <div class="audio-row"><span class="audio-row-label">exercise</span><audio controls preload="none"><source src="../audio/rikai/163_9_2_2.mp3" type="audio/mpeg"></audio></div>
+        <div class="track-script track-note">Title announcement only (lesson / section heading) — no script in the book.</div>
+        <div class="audio-row"><span class="audio-row-label">こたえ</span><audio controls preload="none"><source src="../audio/rikai/track_163_answers.mp3" type="audio/mpeg"></audio></div>
+        <div class="track-script track-note">Script = sentences ❶–❻ below with the answers filled in (こたえとスクリプト p.184: 「88ページと おなじ」).</div>
+      </div>
+      <div class="callout" style="margin-bottom:16px;">
+        <strong>❶–❸</strong>　a てつだいます<span class="exercise-en"> — help</span>　b はたらきます<span class="exercise-en"> — work</span>　c べんきょうします<span class="exercise-en"> — study</span><br>
+        <strong>❹–❻</strong>　d いきます<span class="exercise-en"> — go</span>　e かえります<span class="exercise-en"> — go home</span>　f きます<span class="exercise-en"> — come</span>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❶</div>
+        <div class="exercise-context">1<ruby>月<rt>がつ</rt></ruby>に <ruby>大学<rt>だいがく</rt></ruby>の しけんが あるので、<ruby>毎日<rt>まいにち</rt></ruby>（　）。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">c べんきょうしていました</span></div>
+        <div class="exercise-en"><span class="opts"><span class="opt-no">a てつだいます — help</span><span class="opt-no">b はたらきます — work</span><span class="opt-ok">c べんきょうします — study ✓</span></span>I had university exams in January, so I was studying every day. (example)</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❷</div>
+        <div class="exercise-context">いい アルバイトが あったので、ゆうびんきょくで（　）。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">b はたらいていました</span></div>
+        <div class="exercise-en"><span class="opts"><span class="opt-no">a てつだいます — help</span><span class="opt-ok">b はたらきます — work ✓</span><span class="opt-no">c べんきょうします — study</span></span>I had a good part-time job, so I was working at the post office.</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❸</div>
+        <div class="exercise-context">お<ruby>正月<rt>しょうがつ</rt></ruby>は <ruby>特別<rt>とくべつ</rt></ruby>な <ruby>料理<rt>りょうり</rt></ruby>を たくさん <ruby>作<rt>つく</rt></ruby>るので、うちで <ruby>母<rt>はは</rt></ruby>を（　）。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">a てつだっていました</span></div>
+        <div class="exercise-en"><span class="opts"><span class="opt-ok">a てつだいます — help ✓</span><span class="opt-no">b はたらきます — work</span><span class="opt-no">c べんきょうします — study</span></span>At New Year we make lots of special food, so I was helping my mother at home.</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❹</div>
+        <div class="exercise-context"><ruby>冬休<rt>ふゆやす</rt></ruby>みは ドイツから <ruby>友<rt>とも</rt></ruby>だちが（　）ので、<ruby>東京<rt>とうきょう</rt></ruby>を あんないしました。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">f きていた</span></div>
+        <div class="exercise-en"><span class="opts"><span class="opt-no">d いきます — go</span><span class="opt-no">e かえります — go home</span><span class="opt-ok">f きます — come ✓</span></span>Over the winter holidays a friend had come from Germany, so I showed them around Tokyo.</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❺</div>
+        <div class="exercise-context">ホセさんは <ruby>正月休<rt>しょうがつやす</rt></ruby>みは ずっと メキシコの <ruby>家<rt>いえ</rt></ruby>に（　）。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">e かえっていました</span></div>
+        <div class="exercise-en"><span class="opts"><span class="opt-no">d いきます — go</span><span class="opt-ok">e かえります — go home ✓</span><span class="opt-no">f きます — come</span></span>José was back at his home in Mexico for the whole New Year holiday.</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❻</div>
+        <div class="exercise-context">やぎさんは 1<ruby>週間<rt>しゅうかん</rt></ruby>、<ruby>旅行<rt>りょこう</rt></ruby>で インドに（　）。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">d いっていました</span></div>
+        <div class="exercise-en"><span class="opts"><span class="opt-ok">d いきます — go ✓</span><span class="opt-no">e かえります — go home</span><span class="opt-no">f きます — come</span></span>Mr Yagi was in India on a trip for a week.</div>
+      </div>
+    </div>
+
+    <div class="rikai-page">
+      <h3>2-3 — かのう ③ · V-(られ)て、／V-(られ)なくて、＿＿ (p.89)</h3>
+      <div class="callout" style="margin-bottom:16px;">
+        <ruby>親<rt>おや</rt></ruby>に <ruby>会<rt>あ</rt></ruby>え<strong>て</strong>、よかったです。<span class="exercise-en"> — It was good to be able to see my parents.</span><br>
+        <ruby>友<rt>とも</rt></ruby>だちに <ruby>会<rt>あ</rt></ruby>え<strong>なくて</strong>、ざんねんでした。<span class="exercise-en"> — It was a shame I couldn't see my friends.</span><br>
+        <strong>＜V かのうけい＞</strong> あえます：あえて　／　あえません：あえない → あえなくて<span class="exercise-en"> — Giving the reason for / cause of a feeling with a potential verb (→ ① L6, ② L7).</span>
+      </div>
+
+      <h3>2-3 ① — ただしい ほうを えらびましょう。 (p.89 · CHECK! 164)</h3>
+      <div class="audio-block">
+        <div class="audio-block-label">▶ CHECK! 164</div>
+        <div class="audio-row"><span class="audio-row-label">exercise</span><audio controls preload="none"><source src="../audio/rikai/164_9_2_3(1).mp3" type="audio/mpeg"></audio></div>
+        <div class="track-script track-note">Title announcement only (lesson / section heading) — no script in the book.</div>
+        <div class="audio-row"><span class="audio-row-label">こたえ</span><audio controls preload="none"><source src="../audio/rikai/track_164_answers.mp3" type="audio/mpeg"></audio></div>
+        <div class="track-script track-note">Script = sentences ❶–❺ below with the answers filled in (こたえとスクリプト p.184: 「89ページと おなじ」).</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❶</div>
+        <div class="exercise-context"><ruby>長<rt>なが</rt></ruby>い <ruby>休<rt>やす</rt></ruby>みは ゆっくり <ruby>好<rt>す</rt></ruby>きな ことが（a できて　b できなくて）、うれしいです。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">a できて</span></div>
+        <div class="exercise-en"><span class="opts"><span class="opt-ok">a できて — could do ✓</span><span class="opt-no">b できなくて — couldn't do</span></span>During the long holiday I could take my time doing what I like, so I'm happy. (example)</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❷</div>
+        <div class="exercise-context">クリスマスコンサートの チケットが うりきれで（a <ruby>買<rt>か</rt></ruby>えて　b <ruby>買<rt>か</rt></ruby>えなくて）、ざんねんです。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">b 買えなくて</span></div>
+        <div class="exercise-en"><span class="opts"><span class="opt-no">a 買えて — could buy</span><span class="opt-ok">b 買えなくて — couldn't buy ✓</span></span>The Christmas concert tickets were sold out and I couldn't buy one — a shame.</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❸</div>
+        <div class="exercise-context">お<ruby>正月<rt>しょうがつ</rt></ruby>は ひさしぶりに <ruby>国<rt>くに</rt></ruby>に（a <ruby>帰<rt>かえ</rt></ruby>れて　b <ruby>帰<rt>かえ</rt></ruby>れなくて）、よかったです。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">a 帰れて</span></div>
+        <div class="exercise-en"><span class="opts"><span class="opt-ok">a 帰れて — could go home ✓</span><span class="opt-no">b 帰れなくて — couldn't go home</span></span>At New Year I could go home to my country for the first time in a while — it was great.</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❹</div>
+        <div class="exercise-context"><ruby>安<rt>やす</rt></ruby>い ひこうきの チケットが（a <ruby>買<rt>か</rt></ruby>えて　b <ruby>買<rt>か</rt></ruby>えなくて）、よかったです。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">a 買えて</span></div>
+        <div class="exercise-en"><span class="opts"><span class="opt-ok">a 買えて — could buy ✓</span><span class="opt-no">b 買えなくて — couldn't buy</span></span>I was glad I could get a cheap plane ticket.</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❺</div>
+        <div class="exercise-context">かぜで ニューイヤーパーティーに（a <ruby>行<rt>い</rt></ruby>けて　b <ruby>行<rt>い</rt></ruby>けなくて）、ざんねんでした。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">b 行けなくて</span></div>
+        <div class="exercise-en"><span class="opts"><span class="opt-no">a 行けて — could go</span><span class="opt-ok">b 行けなくて — couldn't go ✓</span></span>I had a cold and couldn't go to the New Year party — a shame.</div>
+      </div>
+
+      <h3>2-3 ② — <ruby>聞<rt>き</rt></ruby>いて えらびましょう。 (p.89 · 165–167)</h3>
+      <p class="grammar-meta">3<ruby>人<rt>にん</rt></ruby>は お<ruby>正月<rt>しょうがつ</rt></ruby>に <ruby>何<rt>なに</rt></ruby>を しましたか。<span class="exercise-en"> — What did the three people do over New Year?</span></p>
+      <div class="audio-block">
+        <div class="audio-block-label">▶ 165–167 (also used for ③)</div>
+        <div class="audio-row"><span class="audio-row-label">exercise</span><audio controls preload="none"><source src="../audio/rikai/165_9_2_3(2).mp3" type="audio/mpeg"></audio></div>
+        <div class="track-script track-note">Title announcement only (lesson / section heading) — no script in the book.</div>
+        <div class="audio-row"><span class="audio-row-label">1 ホセ</span><audio controls preload="none"><source src="../audio/rikai/track_165_1.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="script" title="Show / hide this script">スクリプト</button><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="track-script"><div class="track-src">スクリプト · p.184</div>
+          <div class="rikai-line"><div class="rikai-speaker">きやま</div><span class="rikai-jp">ホセさん、メキシコに かえって、どうでしたか。</span><span class="rikai-en">José, how was it going back to Mexico?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">ホセ</div><span class="rikai-jp">ひさしぶりに かぞくと ゆっくり <ruby>話<rt>はな</rt></ruby>せて、ほんとうに よかったです。</span><span class="rikai-en">It was really great to be able to talk with my family at leisure after so long.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">きやま</div><span class="rikai-jp">そうですか。</span><span class="rikai-en">I see.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">ホセ</div><span class="rikai-jp">はい。そして、<ruby>母<rt>はは</rt></ruby>の <ruby>料理<rt>りょうり</rt></ruby>が <ruby>食<rt>た</rt></ruby>べられて、よかったです。</span><span class="rikai-en">Yes. And it was great to be able to eat my mother's cooking.</span></div>
+        </div>
+        <div class="audio-row"><span class="audio-row-label">2 カルメン</span><audio controls preload="none"><source src="../audio/rikai/track_166_2.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="script" title="Show / hide this script">スクリプト</button><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="track-script"><div class="track-src">スクリプト · p.184</div>
+          <div class="rikai-line"><div class="rikai-speaker">きやま</div><span class="rikai-jp">カルメンさんは？</span><span class="rikai-en">And you, Carmen?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">カルメン</div><span class="rikai-jp"><ruby>私<rt>わたし</rt></ruby>は <ruby>何<rt>なに</rt></ruby>も しないで すごせて、らくでした。それから、りょうしんに <ruby>子<rt>こ</rt></ruby>どもの かおを <ruby>見<rt>み</rt></ruby>せられて、よかったです。りょうしんも よろこんでました。</span><span class="rikai-en">I could spend the time without doing anything, so it was relaxing. And I was glad I could show my parents the children. My parents were happy too.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">きやま</div><span class="rikai-jp">それは よかったですね。</span><span class="rikai-en">That's great.</span></div>
+        </div>
+        <div class="audio-row"><span class="audio-row-label">3 きやま</span><audio controls preload="none"><source src="../audio/rikai/track_167_3.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="script" title="Show / hide this script">スクリプト</button><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="track-script"><div class="track-src">スクリプト · p.184</div>
+          <div class="rikai-line"><div class="rikai-speaker">ホセ</div><span class="rikai-jp">きやまさんは どう していましたか。</span><span class="rikai-en">What did you do, Mr Kiyama?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">きやま</div><span class="rikai-jp"><ruby>私<rt>わたし</rt></ruby>も かえってたんですよ。でも、<ruby>大雪<rt>おおゆき</rt></ruby>で どこにも <ruby>行<rt>い</rt></ruby>けなくて、たいくつでした。<ruby>古<rt>ふる</rt></ruby>い <ruby>友<rt>とも</rt></ruby>だちにも <ruby>会<rt>あ</rt></ruby>えなくて、ざんねんでした。</span><span class="rikai-en">I went home too. But because of heavy snow I couldn't go anywhere, so it was boring. And I couldn't meet my old friends either — a shame.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">ホセ</div><span class="rikai-jp">へえ、たいへんでしたね。</span><span class="rikai-en">Wow, that sounds rough.</span></div>
+        </div>
+      </div>
+      <div class="callout" style="margin-bottom:16px;">
+        <strong>a</strong> かぞくと <ruby>話<rt>はな</rt></ruby>す<span class="exercise-en"> — chatting with the family</span><br>
+        <strong>b</strong> ソファで ごろごろ<span class="exercise-en"> — lazing on the sofa while someone else does the chores</span><br>
+        <strong>c</strong> ✗ <ruby>友<rt>とも</rt></ruby>だちと かんぱい<span class="exercise-en"> — ✗ a toast with friends (didn't happen)</span><br>
+        <strong>d</strong> <ruby>母<rt>はは</rt></ruby>の <ruby>料理<rt>りょうり</rt></ruby><span class="exercise-en"> — mother's home cooking</span><br>
+        <strong>e</strong> ✗ <ruby>大雪<rt>おおゆき</rt></ruby>で <ruby>車<rt>くるま</rt></ruby>が うごかない<span class="exercise-en"> — ✗ car buried in snow</span><br>
+        <strong>f</strong> <ruby>親<rt>おや</rt></ruby>と <ruby>子<rt>こ</rt></ruby>どもが トランプ<span class="exercise-en"> — grandparents playing cards with the children</span>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❶</div>
+        <div class="exercise-context">ホセさん ❶</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">a</span></div>
+        <div class="exercise-en">Chatted with his family at leisure. (example)</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❷</div>
+        <div class="exercise-context">ホセさん ❷</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">d</span></div>
+        <div class="exercise-en">Ate his mother's cooking.</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❸</div>
+        <div class="exercise-context">カルメンさん ❸</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">b</span></div>
+        <div class="exercise-en">Spent the time doing nothing — relaxing.</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❹</div>
+        <div class="exercise-context">カルメンさん ❹</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">f</span></div>
+        <div class="exercise-en">Showed her parents the children.</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❺</div>
+        <div class="exercise-context">きやまさん ❺</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">e</span></div>
+        <div class="exercise-en">Heavy snow — couldn't go anywhere.</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❻</div>
+        <div class="exercise-context">きやまさん ❻</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">c</span></div>
+        <div class="exercise-en">Couldn't meet his old friends.</div>
+      </div>
+
+      <h3>2-3 ③ — ②を もう いちど <ruby>聞<rt>き</rt></ruby>いて、ことばを えらんで、ただしい かたちを <ruby>書<rt>か</rt></ruby>きましょう。 (p.90 · 165–167 → CHECK! 168)</h3>
+      <div class="audio-block">
+        <div class="audio-block-label">▶ CHECK! 168</div>
+        <div class="audio-row"><span class="audio-row-label">こたえ</span><audio controls preload="none"><source src="../audio/rikai/track_168_answers.mp3" type="audio/mpeg"></audio></div>
+        <div class="track-script track-note">Script = sentences ❶–❻ below with the answers filled in (こたえとスクリプト p.184: 「90ページと おなじ」).</div>
+      </div>
+      <div class="callout" style="margin-bottom:16px;">
+        a たべます<span class="exercise-en"> — eat</span>　b みせます<span class="exercise-en"> — show</span>　c はなします<span class="exercise-en"> — talk</span>　d あいます<span class="exercise-en"> — meet</span>　e すごします<span class="exercise-en"> — spend (time)</span>　f いきます<span class="exercise-en"> — go</span>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❶</div>
+        <div class="exercise-context">ホセさん：<ruby>家族<rt>かぞく</rt></ruby>と ゆっくり（　）、ほんとうに よかったです。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">c はなせて</span></div>
+        <div class="exercise-en">It was really great to be able to talk with my family at leisure. (example)</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❷</div>
+        <div class="exercise-context">ホセさん：<ruby>私<rt>わたし</rt></ruby>は ひさしぶりに <ruby>母<rt>はは</rt></ruby>の <ruby>料理<rt>りょうり</rt></ruby>が（　）、よかったです。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">a たべられて</span></div>
+        <div class="exercise-en">It was great to be able to eat my mother's cooking after so long.</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❸</div>
+        <div class="exercise-context">カルメンさん：<ruby>私<rt>わたし</rt></ruby>は <ruby>何<rt>なに</rt></ruby>も しないで（　）、らくでした。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">e すごせて</span></div>
+        <div class="exercise-en">I could spend the time without doing anything, so it was relaxing.</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❹</div>
+        <div class="exercise-context">カルメンさん：<ruby>親<rt>おや</rt></ruby>に <ruby>子<rt>こ</rt></ruby>どもの かおを（　）、よかったです。<ruby>親<rt>おや</rt></ruby>も とても <ruby>喜<rt>よろこ</rt></ruby>びました。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">b みせられて</span></div>
+        <div class="exercise-en">It was great to be able to show my parents the children. My parents were very happy too.</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❺</div>
+        <div class="exercise-context">きやまさん：<ruby>大雪<rt>おおゆき</rt></ruby>で、どこにも（　）、たいくつでした。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">f いけなくて</span></div>
+        <div class="exercise-en">Because of the heavy snow I couldn't go anywhere, so it was boring.</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❻</div>
+        <div class="exercise-context">きやまさん：<ruby>古<rt>ふる</rt></ruby>い <ruby>友<rt>とも</rt></ruby>だちに（　）、ざんねんでした。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">d あえなくて</span></div>
+        <div class="exercise-en">It was a shame I couldn't meet my old friends.</div>
+      </div>
+
+      <h3>2-4 — 1の かいわ (p.88) を れんしゅうしましょう。 (p.90)</h3>
+      <p class="grammar-meta">Practise the アニス／ホセ dialogue from 2-1 (track 162 above) — swap in your own holiday.<span class="exercise-en"> — e.g. ひさしぶりに ＿＿に ＿＿て、よかったです。</span></p>
+    </div>
+
+    <div class="rikai-page">
+      <h3>3-1 — <ruby>聞<rt>き</rt></ruby>きましょう。 (p.90 · 169 · 170)</h3>
+      <div class="audio-block">
+        <div class="audio-block-label">▶ 169 · 170</div>
+        <div class="audio-row"><span class="audio-row-label">exercise</span><audio controls preload="none"><source src="../audio/rikai/169_9_3_1.mp3" type="audio/mpeg"></audio></div>
+        <div class="track-script track-note">Title announcement only (lesson / section heading) — no script in the book.</div>
+        <div class="audio-row"><span class="audio-row-label">かいわ</span><audio controls preload="none"><source src="../audio/rikai/169_9_3_1_kaiwa.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="track-script page-text"><div class="track-src">スクリプト · p.90 · printed on the textbook page</div>
+          <div class="rikai-line"><div class="rikai-speaker">チョウ</div><span class="rikai-jp">お<ruby>正月<rt>しょうがつ</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みは どう していましたか。</span><span class="rikai-en">What did you do over the New Year holiday?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">くの</div><span class="rikai-jp"><ruby>休<rt>やす</rt></ruby>みが <ruby>短<rt>みじか</rt></ruby>かったので、うちに いました。</span><span class="rikai-en">The holiday was short, so I stayed at home.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">チョウ</div><span class="rikai-jp">そうですか。<ruby>休<rt>やす</rt></ruby>みは <ruby>何日<rt>なんにち</rt></ruby>ぐらいでしたか。</span><span class="rikai-en">I see. About how many days off did you have?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">くの</div><span class="rikai-jp"><ruby>今年<rt>ことし</rt></ruby>は <ruby>3日<rt>みっか</rt></ruby>しか ありませんでした。</span><span class="rikai-en">This year I only had three days.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">チョウ</div><span class="rikai-jp">そうですか。<ruby>3日間<rt>みっかかん</rt></ruby>だけですか。</span><span class="rikai-en">Really? Only three days?</span></div>
+        </div>
+        <div class="audio-row"><span class="audio-row-label">〜日(間)</span><audio controls preload="none"><source src="../audio/rikai/track_170_nichikan.mp3" type="audio/mpeg"></audio></div>
+        <div class="track-script track-note">Script = the 〜日（間） table below, read aloud (こたえとスクリプト p.184: 「90ページと おなじ」).</div>
+      </div>
+      <div class="grammar-table-wrap">
+        <table class="grammar-table">
+          <thead><tr><th><ruby>漢字<rt>かんじ</rt></ruby></th><th><ruby>読<rt>よ</rt></ruby>み</th><th class="kanji-en-col">Meaning</th></tr></thead>
+          <tbody>
+            <tr><td class="pattern-col">〜日（間）</td><td>〜（かん）</td><td class="kanji-en-col">for … days</td></tr>
+            <tr><td class="pattern-col">1日</td><td>いちにち</td><td class="kanji-en-col">1 day (not ついたち)</td></tr>
+            <tr><td class="pattern-col">2日（間）</td><td>ふつか（かん）</td><td class="kanji-en-col">2 days</td></tr>
+            <tr><td class="pattern-col">3日（間）</td><td>みっか（かん）</td><td class="kanji-en-col">3 days</td></tr>
+            <tr><td class="pattern-col">4日（間）</td><td>よっか（かん）</td><td class="kanji-en-col">4 days</td></tr>
+            <tr><td class="pattern-col">5日（間）</td><td>いつか（かん）</td><td class="kanji-en-col">5 days</td></tr>
+            <tr><td class="pattern-col">6日（間）</td><td>むいか（かん）</td><td class="kanji-en-col">6 days</td></tr>
+            <tr><td class="pattern-col">7日（間）</td><td>なのか（かん）</td><td class="kanji-en-col">7 days</td></tr>
+            <tr><td class="pattern-col">＝1週間</td><td>いっしゅうかん</td><td class="kanji-en-col">= 1 week</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout" style="margin-top:16px;">
+        <ruby>3日<rt>みっか</rt></ruby><strong>しか</strong> ありません<strong>でした</strong>。 ／ <ruby>3日間<rt>みっかかん</rt></ruby><strong>だけ</strong>ですか。<span class="exercise-en"> — しか + negative = "only" (less than hoped) · だけ = neutral "only" — see 文法 3 above. The rest of section 3 (p.91 ②) is next time.</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="katsudoo">
+    <div class="section-head">
+      <span class="section-num">07</span>
+      <h2>かつどう pp.76–79 (<ruby>前回<rt>ぜんかい</rt></ruby> · 12/7) — だい9か「お<ruby>正月<rt>しょうがつ</rt></ruby>は どう していましたか」</h2>
+    </div>
+    <div class="callout" style="margin-bottom:32px;">
+      <strong>トピック5:</strong> とくべつな <ruby>日<rt>ひ</rt></ruby><span class="exercise-en"> — Special Days</span><br>
+      <strong>だい9か:</strong> お<ruby>正月<rt>しょうがつ</rt></ruby>は どう していましたか<span class="exercise-en"> — What did you do over New Year?</span><br>
+      <strong>こたえ:</strong> こたえとスクリプト p.168 · Can-do スクリプト p.152<span class="exercise-en"> — answers and scripts below are copied from the book; pp.78–79 are speaking / reading / writing tasks with no こたえ</span>
+    </div>
+
+    <div class="rikai-page">
+      <h3>2-3 — あなたの <ruby>国<rt>くに</rt></ruby>の <ruby>正月<rt>しょうがつ</rt></ruby>について <ruby>話<rt>はな</rt></ruby>しましょう。 (p.76 · Can-do 25 · 207)</h3>
+      <div class="audio-block">
+        <div class="audio-block-label">▶ Can-do 25 · 207</div>
+        <div class="audio-row"><span class="audio-row-label">Can-do 25</span><audio controls preload="none"><source src="../audio/katsudoo/track_207_cando25.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="track-script page-text"><div class="track-src">スクリプト · p.152 · also printed on the textbook page</div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp"><ruby>正月<rt>しょうがつ</rt></ruby>／<ruby>正月<rt>しょうがつ</rt></ruby>の じゅんびは どうですか。</span><span class="rikai-en">How is New Year / the New Year preparation?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">B</div><span class="rikai-jp">いそがしいですよ。<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>とか <ruby>料理<rt>りょうり</rt></ruby>とか じゅんびが たくさん ありますから。</span><span class="rikai-en">It's busy. There's lots of preparation — shopping, cooking and so on.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp"><ruby>正月<rt>しょうがつ</rt></ruby>の <ruby>料理<rt>りょうり</rt></ruby>ですか。</span><span class="rikai-en">New Year's food?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">B</div><span class="rikai-jp">はい。<ruby>正月<rt>しょうがつ</rt></ruby>は <ruby>料理<rt>りょうり</rt></ruby>を たくさん <ruby>作<rt>つく</rt></ruby>ります。</span><span class="rikai-en">Yes. At New Year we cook a lot.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">そうですか。</span><span class="rikai-en">I see.</span></div>
+        </div>
+      </div>
+      <div class="callout" style="margin-top:16px;">
+        <strong>〜<ruby>間<rt>かん</rt></ruby></strong> — <ruby>3日間<rt>みっかかん</rt></ruby> ＝ <ruby>3日<rt>みっか</rt></ruby><span class="exercise-en"> — 〜間 = for a period of … (3日間 = for three days)</span><br>
+        <ruby>休<rt>やす</rt></ruby>みは <ruby>3日間<rt>みっかかん</rt></ruby><strong>しか</strong> ありま<strong>せん</strong>。<span class="exercise-en"> — The holiday is only three days. (しか + negative = only)</span>
+      </div>
+    </div>
+
+    <div class="rikai-page">
+      <h3>3-1 — <ruby>正月<rt>しょうがつ</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みについて 4<ruby>人<rt>にん</rt></ruby>の <ruby>話<rt>はなし</rt></ruby>を <ruby>聞<rt>き</rt></ruby>きましょう。 (pp.76–77 · 094–097)</h3>
+      <div class="audio-block">
+        <div class="audio-block-label">▶ 094–097</div>
+        <div class="audio-row"><span class="audio-row-label">exercise</span><audio controls preload="none"><source src="../audio/katsudoo/094_9_3_1.mp3" type="audio/mpeg"></audio></div>
+        <div class="track-script track-note">Title announcement only (lesson / section heading) — no script in the book.</div>
+        <div class="audio-row"><span class="audio-row-label">1 カーラ</span><audio controls preload="none"><source src="../audio/katsudoo/track_094_kaara_san.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="script" title="Show / hide this script">スクリプト</button><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="audio-row"><span class="audio-row-label">1 (n)</span><audio controls preload="none"><source src="../audio/katsudoo/track_094n_kaara_san.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="script" title="Show / hide this script">スクリプト</button><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="track-script"><div class="track-src">スクリプト · p.168 · (n) = same dialogue, slower</div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">カーラさん、<ruby>正月<rt>しょうがつ</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みは どう していましたか。</span><span class="rikai-en">Carla, what did you do over the New Year holiday?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">カーラ</div><span class="rikai-jp">お<ruby>正月<rt>しょうがつ</rt></ruby>は ずっと フランスに かえってました。</span><span class="rikai-en">I was back in France the whole New Year.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">ああ、そうですか。どうでしたか、フランスは。</span><span class="rikai-en">Oh, really? How was France?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">カーラ</div><span class="rikai-jp">はい、ひさしぶりに おやや しんせきに <ruby>会<rt>あ</rt></ruby>えて、よかったです。</span><span class="rikai-en">It was great to be able to see my parents and relatives after so long.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">そうですか。</span><span class="rikai-en">I see.</span></div>
+        </div>
+        <div class="audio-row"><span class="audio-row-label">2 キム</span><audio controls preload="none"><source src="../audio/katsudoo/track_095_kimu_san.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="script" title="Show / hide this script">スクリプト</button><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="audio-row"><span class="audio-row-label">2 (n)</span><audio controls preload="none"><source src="../audio/katsudoo/track_095n_kimu_san.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="script" title="Show / hide this script">スクリプト</button><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="track-script"><div class="track-src">スクリプト · p.168 · (n) = same dialogue, slower</div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">キムさん、お<ruby>正月<rt>しょうがつ</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みは どう してましたか。</span><span class="rikai-en">Kim, what did you do over the New Year holiday?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">キム</div><span class="rikai-jp">ことしは いもうとが かんこくから あそびに <ruby>来<rt>き</rt></ruby>てたので、<ruby>東京<rt>とうきょう</rt></ruby>に いました。</span><span class="rikai-en">This year my younger sister was visiting from Korea, so I stayed in Tokyo.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">そうですか。いもうとさんと いっしょで、よかったですね。</span><span class="rikai-en">I see. How nice to be with your sister.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">キム</div><span class="rikai-jp">はい、<ruby>東京<rt>とうきょう</rt></ruby>を あちこち あんないできて、よかったです。</span><span class="rikai-en">Yes, it was great to be able to show her around all over Tokyo.</span></div>
+        </div>
+        <div class="audio-row"><span class="audio-row-label">3 シン</span><audio controls preload="none"><source src="../audio/katsudoo/track_096_shin_san.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="script" title="Show / hide this script">スクリプト</button><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="audio-row"><span class="audio-row-label">3 (n)</span><audio controls preload="none"><source src="../audio/katsudoo/track_096n_shin_san.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="script" title="Show / hide this script">スクリプト</button><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="track-script"><div class="track-src">スクリプト · p.168 · (n) = same dialogue, slower</div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">シンさん、お<ruby>正月<rt>しょうがつ</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みは どう してましたか。</span><span class="rikai-en">Singh, what did you do over the New Year holiday?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">シン</div><span class="rikai-jp"><ruby>休<rt>やす</rt></ruby>みが みじかかったので、うちで ごろごろしてました。</span><span class="rikai-en">The holiday was short, so I lazed around at home.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">え？<ruby>休<rt>やす</rt></ruby>みは なんにちぐらいでしたか。</span><span class="rikai-en">Huh? About how many days off did you have?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">シン</div><span class="rikai-jp">ことしは <ruby>3日<rt>みっか</rt></ruby>かんしか ありませんでした。</span><span class="rikai-en">This year I only had three days.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">え、<ruby>3日<rt>みっか</rt></ruby>？</span><span class="rikai-en">What, three days?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">シン</div><span class="rikai-jp">ええ。でも、インドえいがの DVD が たくさん <ruby>見<rt>み</rt></ruby>れて、よかったですよ。</span><span class="rikai-en">Yes. But it was nice to be able to watch lots of Indian film DVDs.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">そうですか。</span><span class="rikai-en">I see.</span></div>
+        </div>
+        <div class="audio-row"><span class="audio-row-label">4 よしだ</span><audio controls preload="none"><source src="../audio/katsudoo/track_097_yoshida_san.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="script" title="Show / hide this script">スクリプト</button><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="audio-row"><span class="audio-row-label">4 (n)</span><audio controls preload="none"><source src="../audio/katsudoo/track_097n_yoshida_san.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="script" title="Show / hide this script">スクリプト</button><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="track-script"><div class="track-src">スクリプト · p.168 · (n) = same dialogue, slower</div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">よしださん、<ruby>正月<rt>しょうがつ</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みは どうでしたか。</span><span class="rikai-en">Yoshida-san, how was your New Year holiday?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">よしだ</div><span class="rikai-jp">かぞくで ホンコンに りょこうに <ruby>行<rt>い</rt></ruby>ってました。</span><span class="rikai-en">I went on a family trip to Hong Kong.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">わあ、ホンコンりょこうですか。どのぐらい？</span><span class="rikai-en">Wow, a trip to Hong Kong! For how long?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">よしだ</div><span class="rikai-jp"><ruby>4日<rt>よっか</rt></ruby>かん（よっかかん）です。<ruby>休<rt>やす</rt></ruby>みが <ruby>4日<rt>よっか</rt></ruby>かんしか とれませんでしたから。でも、つまや こどもと いっしょに すごせて、よかったです。</span><span class="rikai-en">Four days. I could only get four days off. But it was good to be able to spend time with my wife and kids.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">そうですか。</span><span class="rikai-en">I see.</span></div>
+        </div>
+      </div>
+      <p class="grammar-meta">(1) 4<ruby>人<rt>にん</rt></ruby>は <ruby>正月<rt>しょうがつ</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みに どこに いましたか。 a フランス　b ホンコン　c <ruby>東京<rt>とうきょう</rt></ruby>　d <ruby>自分<rt>じぶん</rt></ruby>の <ruby>家<rt>いえ</rt></ruby><span class="exercise-en"> — (1) Where were the four during the New Year holiday? a France · b Hong Kong · c Tokyo · d their own home</span></p>
+      <p class="grammar-meta">(2) <ruby>何<rt>なに</rt></ruby>を しましたか。（p.77 の え e–h）<span class="exercise-en"> — (2) What did they do? (pictures on p.77: e hugging family/relatives · f bus tour in Hong Kong · g showing someone around the city · h lazing at home with DVDs)</span></p>
+      <div class="grammar-table-wrap">
+        <table class="grammar-table">
+          <thead><tr><th></th><th>1 カーラさん</th><th>2 キムさん</th><th>3 シンさん</th><th>4 よしださん</th></tr></thead>
+          <tbody>
+            <tr><td>(1)</td><td>a <span style="color:var(--muted)">(れい)</span></td><td>c</td><td>d</td><td>b</td></tr>
+            <tr><td>(2)</td><td>e <span style="color:var(--muted)">(れい)</span></td><td>g</td><td>h</td><td>f</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="rikai-page">
+      <h3>3-2 — ルールを はっけんしましょう。 (p.77)</h3>
+      <div class="pattern-box">
+        <div class="pattern-formula">(1) お<ruby>正月<rt>しょうがつ</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みは ずっと フランスに <strong>かえって（い）ました</strong>。</div>
+        <div class="pattern-gloss">V-て（い）ました — what you were doing over a period (spoken: かえってました) · ごろごろします → ごろごろして · かえります → かえって · きます → きて · いきます → いって</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❶</div>
+        <div class="exercise-context">いもうとが <ruby>東京<rt>とうきょう</rt></ruby>に（あそびに きます →　　いました）。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">あそびに きていました</span></div>
+        <div class="exercise-en">My younger sister was visiting Tokyo. (れい: 4日間、ホンコンに 旅行に 行って（い）ました — I was on a trip to Hong Kong for four days.)</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❷</div>
+        <div class="exercise-context">うちで（ごろごろします →　　いました）。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">ごろごろしていました</span></div>
+        <div class="exercise-en">I was lazing around at home.</div>
+      </div>
+      <div class="pattern-box" style="margin-top:20px;">
+        <div class="pattern-formula">(2) ひさしぶりに おやや しんせきに <strong><ruby>会<rt>あ</rt></ruby>えて</strong>、よかったです。</div>
+        <div class="pattern-gloss">V-(られ)て、よかったです — it was good to be able to … (potential て-form) · あんないできます → あんないできて · あえます → あえて · みられます → みられて／みれて · すごせます → すごせて</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❸</div>
+        <div class="exercise-context">いもうとに <ruby>東京<rt>とうきょう</rt></ruby>を（あんないできます →　　）、よかったです。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">あんないできて</span></div>
+        <div class="exercise-en">It was good to be able to show my sister around Tokyo. (れい: つまや 子どもと いっしょに すごせて、よかったです — It was good to be able to spend time with my wife and kids.)</div>
+      </div>
+      <div class="exercise-item">
+        <div class="exercise-num">❹</div>
+        <div class="exercise-context">インドえいがの DVD が たくさん（みられます →　　）、よかったです。</div>
+        <div class="exercise-answer"><span class="answer-arrow">→</span><span class="answer-val">みられて</span></div>
+        <div class="exercise-en">It was good to be able to watch lots of Indian film DVDs.</div>
+      </div>
+    </div>
+
+    <div class="rikai-page">
+      <h3>3 — <ruby>正月<rt>しょうがつ</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みの あとで <ruby>友<rt>とも</rt></ruby>だちと <ruby>話<rt>はな</rt></ruby>しましょう。 (p.78 · Can-do 26 · 208)</h3>
+      <p class="grammar-meta">Model conversation (script → p.152). Swap the boxed parts for your own New Year / holiday: where you were, what was good, how many days off.<span class="exercise-en"> — Talk with a friend after the New Year holidays. No answer key — this is a speaking task.</span></p>
+      <div class="audio-block">
+        <div class="audio-block-label">▶ Can-do 26 · 208</div>
+        <div class="audio-row"><span class="audio-row-label">Can-do 26</span><audio controls preload="none"><source src="../audio/katsudoo/track_208_cando26.mp3" type="audio/mpeg"></audio><span class="tt-btns"><button class="tt-btn" data-t="en" title="Show / hide the English for this script">EN</button></span></div>
+        <div class="track-script page-text"><div class="track-src">スクリプト · p.152 · also printed on the textbook page</div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">あけまして おめでとうございます。</span><span class="rikai-en">Happy New Year!</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">B</div><span class="rikai-jp">あけまして おめでとうございます。</span><span class="rikai-en">Happy New Year!</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp"><span class="hl">お<ruby>正月<rt>しょうがつ</rt></ruby>の <ruby>休<rt>やす</rt></ruby>み</span>は どう してましたか。</span><span class="rikai-en">What did you do over the New Year holidays?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">B</div><span class="rikai-jp"><span class="hl">ずっと フランスに かえってました</span>。</span><span class="rikai-en">I was back home in France the whole time.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">ああ、そうですか。どうでしたか。</span><span class="rikai-en">Oh, really? How was it?</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">B</div><span class="rikai-jp"><span class="hl">おやに <ruby>会<rt>あ</rt></ruby>えて</span>、よかったです。</span><span class="rikai-en">It was good to be able to see my parents.</span></div>
+          <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp">そうですか。それは よかったですね。</span><span class="rikai-en">I see. That's nice.</span></div>
+        </div>
+      </div>
+      <p class="grammar-meta" style="margin-top:12px;">p.78 の つづき（<ruby>音声<rt>おんせい</rt></ruby>なし）<span class="exercise-en"> — continuation on p.78 (not in the audio)</span></p>
+      <div class="rikai-line"><div class="rikai-speaker">B</div><span class="rikai-jp"><ruby>休<rt>やす</rt></ruby>みは どのぐらい ありましたか。</span><span class="rikai-en">How long was your holiday?</span></div>
+      <div class="rikai-line"><div class="rikai-speaker">A</div><span class="rikai-jp"><span class="hl"><ruby>3日間<rt>みっかかん</rt></ruby></span> しか ありませんでした。</span><span class="rikai-en">I only had three days.</span></div>
+      <div class="callout" style="margin-top:16px;">
+        <strong>れい</strong> — <ruby>休<rt>やす</rt></ruby>みは ずっと デンマークの うちに いました。かぞくと いっしょに すごせて、よかったです。でも、<ruby>休<rt>やす</rt></ruby>みが 2<ruby>日<rt>か</rt></ruby>しか ありませんでした。<span class="exercise-en"> — Example answer: I was at home in Denmark the whole holiday. It was good to be able to spend time with my family. But I only had two days off.</span>
+      </div>
+    </div>
+
+    <div class="rikai-page">
+      <h3>4 — ねんがじょう (p.79 · Can-do 27 · 28)</h3>
+      <p class="grammar-meta">Can-do 27 — ねんがじょうを <ruby>読<rt>よ</rt></ruby>みましょう。<span class="exercise-en"> — Read the New Year's cards. (Reading task — no audio, no こたえ.)</span></p>
+      <div class="callout" style="margin-bottom:16px;">
+        <strong>ねんがじょう ①</strong><br>
+        あけまして おめでとうございます<span class="exercise-en"> — Happy New Year</span><br>
+        <ruby>今年<rt>ことし</rt></ruby>も どうぞ よろしく おねがいします<span class="exercise-en"> — I look forward to your kind support again this year</span><br>
+        <ruby>平成<rt>へいせい</rt></ruby><ruby>二十四年<rt>にじゅうよねん</rt></ruby>　<ruby>元旦<rt>がんたん</rt></ruby><span class="exercise-en"> — New Year's Day, Heisei 24 (2012)</span><br>
+        ジョイ・カーター<span class="exercise-en"> — Joy Carter</span>
+      </div>
+      <div class="callout" style="margin-bottom:16px;">
+        <strong>ねんがじょう ②</strong><br>
+        <ruby>明<rt>あ</rt></ruby>けまして おめでとうございます<span class="exercise-en"> — Happy New Year</span><br>
+        <ruby>旧年中<rt>きゅうねんちゅう</rt></ruby>は たいへん お<ruby>世話<rt>せわ</rt></ruby>に なりました。<span class="exercise-en"> — Thank you very much for all your help during the past year.</span><br>
+        <ruby>今年<rt>ことし</rt></ruby>も どうぞ よろしく お<ruby>願<rt>ねが</rt></ruby>い いたします。<span class="exercise-en"> — I humbly ask for your kind support again this year.</span><br>
+        <ruby>平成<rt>へいせい</rt></ruby><ruby>二十四年<rt>にじゅうよねん</rt></ruby>　<ruby>元旦<rt>がんたん</rt></ruby><span class="exercise-en"> — New Year's Day, Heisei 24 (2012)</span><br>
+        <ruby>田中<rt>たなか</rt></ruby> <ruby>新一<rt>しんいち</rt></ruby><span class="exercise-en"> — Shin'ichi Tanaka</span>
+      </div>
+      <div class="grammar-table-wrap">
+        <table class="grammar-table">
+          <thead><tr><th><ruby>漢字<rt>かんじ</rt></ruby></th><th><ruby>読<rt>よ</rt></ruby>み</th><th class="kanji-en-col">Meaning</th></tr></thead>
+          <tbody>
+            <tr><td class="pattern-col">今年</td><td>ことし</td><td class="kanji-en-col">this year</td></tr>
+            <tr><td class="pattern-col">平成</td><td>へいせい</td><td class="kanji-en-col">Heisei era (1989–2019)</td></tr>
+            <tr><td class="pattern-col">元旦</td><td>がんたん</td><td class="kanji-en-col">New Year's Day (morning)</td></tr>
+            <tr><td class="pattern-col">旧年中</td><td>きゅうねんちゅう</td><td class="kanji-en-col">during the past year</td></tr>
+            <tr><td class="pattern-col">世話</td><td>せわ</td><td class="kanji-en-col">care, help</td></tr>
+            <tr><td class="pattern-col">お願い</td><td>おねがい</td><td class="kanji-en-col">request</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="grammar-meta">※ <ruby>元号<rt>げんごう</rt></ruby>は 2019<ruby>年<rt>ねん</rt></ruby>5<ruby>月<rt>がつ</rt></ruby>に <ruby>平成<rt>へいせい</rt></ruby>から <ruby>令和<rt>れいわ</rt></ruby>に なりました。<span class="exercise-en"> — The Japanese era name changed from Heisei to Reiwa in May 2019.</span></p>
+      <p class="grammar-meta" style="margin-top:16px;">Can-do 28 — <ruby>自分<rt>じぶん</rt></ruby>で <ruby>書<rt>か</rt></ruby>きましょう。<span class="exercise-en"> — Write your own New Year's card (blank card on p.79).</span></p>
+      <div class="callout" style="margin-top:8px;">
+        <strong>れい</strong> — あけまして おめでとうございます。<ruby>旧年中<rt>きゅうねんちゅう</rt></ruby>は たいへん お<ruby>世話<rt>せわ</rt></ruby>に なりました。<ruby>今年<rt>ことし</rt></ruby>も どうぞ よろしく お<ruby>願<rt>ねが</rt></ruby>い いたします。<ruby>令和<rt>れいわ</rt></ruby><ruby>九年<rt>くねん</rt></ruby>　<ruby>元旦<rt>がんたん</rt></ruby>　（なまえ）<span class="exercise-en"> — Example (not from the book): Happy New Year. Thank you for all your help last year. I ask for your kind support this year too. New Year's Day, Reiwa 9 (2027) — (your name).</span>
+      </div>
+    </div>
+
+  </section>
+
+  <footer>
+    まるごと<ruby>初級<rt>しょきゅう</rt></ruby>2 A2 · だい9か · 2026年12月14日 · Tolaria
+  </footer>
+
+</div><!-- end container -->
+
+
+<script>
+function saveCheckbox(id, checked) {
+  try { localStorage.setItem(id, checked ? '1' : '0'); } catch(e) {}
+}
+(function() {
+  for (var i = 0; i < 7; i++) {
+    try {
+      var id = 'dec14_cb' + i, el = document.getElementById(id);
+      if (el && localStorage.getItem(id) === '1') el.checked = true;
+    } catch(e) {}
+  }
+})();
+</script>
+<script>
+// per-track toggles: the buttons in an audio row control the next .track-script
+(function(){
+  function scriptFor(btn){var el=btn.closest('.audio-row');while(el&&!(el.classList&&el.classList.contains('track-script')))el=el.nextElementSibling;return el;}
+  function sync(){
+    var sOn=document.body.classList.contains('scripts-visible'),eOn=document.body.classList.contains('translations-visible');
+    document.querySelectorAll('.track-script').forEach(function(t){t.classList.toggle('open',sOn);t.classList.toggle('en-open',eOn);});
+    document.querySelectorAll('.tt-btn').forEach(function(b){b.classList.toggle('on',b.dataset.t==='en'?eOn:sOn);});
+  }
+  document.addEventListener('click',function(e){
+    var b=e.target.closest('.tt-btn');
+    if(b){var t=scriptFor(b);if(!t)return;var cls=b.dataset.t==='en'?'en-open':'open';var on=t.classList.toggle(cls);
+      var row=b.closest('.audio-row'),el=row;while(el&&el.previousElementSibling&&el.previousElementSibling.classList.contains('audio-row'))el=el.previousElementSibling;
+      for(;el&&el!==t;el=el.nextElementSibling)el.querySelectorAll('.tt-btn[data-t="'+b.dataset.t+'"]').forEach(function(x){x.classList.toggle('on',on);});
+      return;}
+  });
+  sync();
+})();
+</script>
+<script>
+// per-text EN buttons: every block with an English translation gets its own toggle
+(function(){
+  function btn(target){var b=document.createElement('button');b.className='tt-btn en-btn';b.textContent='EN';b.title='Show / hide the English';
+    b.onclick=function(){b.classList.toggle('on',target.classList.toggle('en-open'));};return b;}
+  var units=[];
+  document.querySelectorAll('.example-en,.rikai-en,.exercise-en,.dialogue-en').forEach(function(e){
+    if(e.closest('.track-script'))return;  // audio scripts have their own per-track buttons
+    var u=e.closest('.example-item,.exercise-item,.dialogue-line,.rikai-line,.callout,p,li,.info-card');
+    if(u&&units.indexOf(u)<0)units.push(u);
+  });
+  units.forEach(function(u){(u.querySelector('.ai-audio')||(u.classList.contains('dialogue-line')?u.lastElementChild:u)).appendChild(btn(u));});
+  document.querySelectorAll('table').forEach(function(t){
+    if(!t.querySelector('.kanji-en-col'))return;
+    var row=document.createElement('div');row.className='en-btn-row';row.appendChild(btn(t));
+    var w=t.closest('.grammar-table-wrap')||t;w.parentNode.insertBefore(row,w);
+  });
+})();
+</script>
+<script src="../../assets/nav-tree.js"></script>
+<script src="../../assets/nav.js" defer></script>
+</body>
+</html>

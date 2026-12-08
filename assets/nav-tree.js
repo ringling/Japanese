@@ -22,6 +22,10 @@ window.SITE_TREE = [
       "label": "2026年",
       "children": [
        {
+        "label": "12月14日 しゅくだい",
+        "href": "2025-2026/files/2026年12月14日_しゅくだい.html"
+       },
+       {
         "label": "12月7日 しゅくだい",
         "href": "2025-2026/files/2026年12月07日_しゅくだい.html"
        },
