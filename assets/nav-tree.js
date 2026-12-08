@@ -153,6 +153,10 @@ window.SITE_TREE = [
      {
       "label": "Lesson 8 復習",
       "href": "2025-2026/復習/marugoto_a2_l8_recap.html"
+     },
+     {
+      "label": "Lesson 9 復習",
+      "href": "2025-2026/復習/marugoto_a2_l9_recap.html"
      }
     ]
    },
